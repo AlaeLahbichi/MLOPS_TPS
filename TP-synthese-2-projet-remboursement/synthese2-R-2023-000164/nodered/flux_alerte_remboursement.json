@@ -1,0 +1,148 @@
+[
+  {
+    "id": "onglet-R-2023-000164",
+    "type": "tab",
+    "label": "Alerte remboursement R-2023-000164",
+    "disabled": false,
+    "info": "E4 : interroge chaque minute le service remboursement-rf (port 8000) pour le medicament personnel et alerte si la prediction vaut 1."
+  },
+  {
+    "id": "inject1",
+    "type": "inject",
+    "z": "onglet-R-2023-000164",
+    "name": "Toutes les minutes",
+    "props": [
+      {
+        "p": "payload"
+      }
+    ],
+    "repeat": "60",
+    "crontab": "",
+    "once": true,
+    "onceDelay": "1",
+    "topic": "",
+    "payload": "",
+    "payloadType": "date",
+    "x": 150,
+    "y": 100,
+    "wires": [
+      [
+        "fn1"
+      ]
+    ]
+  },
+  {
+    "id": "fn1",
+    "type": "function",
+    "z": "onglet-R-2023-000164",
+    "name": "Requete STRATTERA 18 MG",
+    "func": "// medicament personnel (rang G mod 1977, G = 164) : STRATTERA 18 MG, CODE 6118001071074\nmsg.medicament = \"STRATTERA 18 MG (CODE 6118001071074)\";\nmsg.headers = {\"Content-Type\": \"application/json\"};\nmsg.payload = {\n  dataframe_split: {\n    columns: [\"ppv\",\"ph\",\"prix_br\",\"ecart_br\",\"dosage\",\"generique\",\"nb_meme_dci\",\"injectable\",\"comprime\"],\n    data: [[1066.3, 705.4, 1066.3, 0.0, 18.0, 0, 10, 0, 0]]\n  }\n};\nreturn msg;",
+    "outputs": 1,
+    "x": 370,
+    "y": 100,
+    "wires": [
+      [
+        "http1"
+      ]
+    ]
+  },
+  {
+    "id": "http1",
+    "type": "http request",
+    "z": "onglet-R-2023-000164",
+    "name": "POST :8000/invocations",
+    "method": "POST",
+    "ret": "obj",
+    "paytoqs": "ignore",
+    "url": "http://[::1]:8000/invocations",
+    "tls": "",
+    "persist": false,
+    "proxy": "",
+    "insecureHTTPParser": false,
+    "authType": "",
+    "senderr": false,
+    "headers": [],
+    "x": 610,
+    "y": 100,
+    "wires": [
+      [
+        "switch1",
+        "debug_rep"
+      ]
+    ]
+  },
+  {
+    "id": "switch1",
+    "type": "switch",
+    "z": "onglet-R-2023-000164",
+    "name": "prediction = 1 ?",
+    "property": "payload.predictions[0]",
+    "propertyType": "msg",
+    "rules": [
+      {
+        "t": "eq",
+        "v": "1",
+        "vt": "num"
+      }
+    ],
+    "checkall": "true",
+    "repair": false,
+    "outputs": 1,
+    "x": 840,
+    "y": 100,
+    "wires": [
+      [
+        "fn2"
+      ]
+    ]
+  },
+  {
+    "id": "fn2",
+    "type": "function",
+    "z": "onglet-R-2023-000164",
+    "name": "Message d'alerte",
+    "func": "msg.payload = \"ALERTE : \" + msg.medicament + \" predit NON REMBOURSE (prediction = 1) a \" + new Date().toLocaleTimeString(\"fr-FR\");\nnode.status({fill: \"red\", shape: \"dot\", text: \"alerte \" + new Date().toLocaleTimeString(\"fr-FR\")});\nnode.warn(msg.payload);\nreturn msg;",
+    "outputs": 1,
+    "x": 1040,
+    "y": 100,
+    "wires": [
+      [
+        "debug_alerte"
+      ]
+    ]
+  },
+  {
+    "id": "debug_alerte",
+    "type": "debug",
+    "z": "onglet-R-2023-000164",
+    "name": "ALERTE",
+    "active": true,
+    "tosidebar": true,
+    "console": true,
+    "tostatus": true,
+    "complete": "payload",
+    "targetType": "msg",
+    "statusVal": "payload",
+    "statusType": "auto",
+    "x": 1220,
+    "y": 100,
+    "wires": []
+  },
+  {
+    "id": "debug_rep",
+    "type": "debug",
+    "z": "onglet-R-2023-000164",
+    "name": "Reponse du service",
+    "active": true,
+    "tosidebar": true,
+    "console": false,
+    "tostatus": true,
+    "complete": "payload",
+    "targetType": "msg",
+    "statusVal": "payload",
+    "statusType": "auto",
+    "x": 860,
+    "y": 180,
+    "wires": []
+  }
+]

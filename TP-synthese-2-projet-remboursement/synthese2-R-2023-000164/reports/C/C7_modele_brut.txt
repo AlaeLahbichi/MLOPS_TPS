@@ -1,0 +1,6 @@
+$ python src/modele_brut.py
+/Users/alaethelegend/Desktop/TP/TP-synthese-2-projet-remboursement/synthese2-R-2023-000164/.venv/lib/python3.12/site-packages/mlflow/pyfunc/utils/data_validation.py:187: UserWarning: Add type hints to the `predict` method to enable data validation and automatic signature inference during model logging. Check https://mlflow.org/docs/latest/model/python_model.html#type-hint-usage-in-pythonmodel for more details.
+2026/11/10 20:01:16 INFO mlflow.pyfunc: Validating input example against model signature
+entree = 7 colonnes du referentiel : ['PPV', 'PH', 'PRIX_BR', 'DOSAGE1', 'PRINCEPS_GENERIQUE', 'DCI1', 'FORME']
+STRATTERA 18 MG (DCI connue, nb_meme_dci = 10) : probabilite 0.6669
+meme medicament avec une DCI nouvelle (nb_meme_dci = 1) : probabilite 0.5559

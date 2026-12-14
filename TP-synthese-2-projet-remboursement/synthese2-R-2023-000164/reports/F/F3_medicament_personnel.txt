@@ -1,0 +1,5 @@
+rang G mod 1977 = 164 parmi les non rembourses du fichier v1
+NOM STRATTERA 18 MG | DCI ATOMOXETINE | CODE 6118001071074 | forme GELULE | presentation 1 BOITE 28 GELULE | taux reel 0%
+9 variables : ppv = 1066.3, ph = 705.4, prix_br = 1066.3, ecart_br = 0.0, dosage = 18.0, generique = 0.0, nb_meme_dci = 10.0, injectable = 0.0, comprime = 0.0
+probabilite predite (classe 1) : 0.6669 -> classe 1 ; verite 1 -> correct
+le medicament est dans le jeu de test

@@ -1,0 +1,12 @@
+name: remboursement-R-2023-000164
+
+# environnement : le .venv du projet (requirements.txt) -> lancer avec --env-manager local
+entry_points:
+  main:
+    parameters:
+      algo: {type: string, default: foret}
+      profondeur: {type: float, default: 12}
+      version: {type: string, default: v2}
+    command: "python src/entrainer_mlflow.py --algo {algo} --profondeur {profondeur} --version {version}"
+  pipeline:
+    command: "dvc repro"

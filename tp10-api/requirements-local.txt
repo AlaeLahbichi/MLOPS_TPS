@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+flask
+requests
+pytest
+httpx
+trustme
+python-dotenv

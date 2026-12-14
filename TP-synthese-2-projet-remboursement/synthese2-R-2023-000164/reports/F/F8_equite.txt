@@ -1,0 +1,14 @@
+
+avec la variable generique (F1 0.7434) :
+           taux_prediction_1  taux_fausses_alertes  taux_reel_1
+generique                                                      
+generique             0.1583                0.0295       0.2458
+princeps              0.4447                0.1900       0.4184
+ecart entre groupes : taux de prediction 1 0.2864, fausses alertes 0.1606
+
+sans la variable generique (reentraine) (F1 0.7144) :
+           taux_prediction_1  taux_fausses_alertes  taux_reel_1
+generique                                                      
+generique             0.1597                0.0350       0.2458
+princeps              0.3724                0.1357       0.4184
+ecart entre groupes : taux de prediction 1 0.2126, fausses alertes 0.1008

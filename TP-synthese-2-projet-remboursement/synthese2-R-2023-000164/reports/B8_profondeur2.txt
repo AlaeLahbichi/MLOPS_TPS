@@ -1,0 +1,15 @@
+$ (params.yaml : max_depth 2) dvc repro
+'data/brut/ref-des-medicaments-cnops-2014.xlsx.dvc' didn't change, skipping
+Stage 'valider' didn't change, skipping
+Stage 'preparer' didn't change, skipping
+Running stage 'entrainer':
+> python src/entrainer.py
+foret entrainee : 200 arbres, profondeur 2, graine 164
+Updating lock file 'dvc.lock'
+
+Running stage 'evaluer':
+> python src/evaluer.py
+{'f1': 0.3529, 'precision': 0.8293, 'rappel': 0.2242}
+F1 0.3529 < seuil 0.65 (params.yaml, qualite.seuil_f1) : modele refuse
+ERROR: failed to reproduce 'evaluer': failed to run: python src/evaluer.py, exited with 1
+code retour : 255

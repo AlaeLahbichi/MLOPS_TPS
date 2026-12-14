@@ -1,0 +1,99 @@
+===== xai_importance
+P(fraude) Mme Benali : 0.9033
+            MDI (foret)  permutation  ecart-type
+anciennete        0.498        0.528       0.047
+freq_24h          0.254        0.183       0.028
+montant           0.214        0.115       0.024
+nuit              0.034        0.016       0.008
+===== xai_pdp
+montant     PDP de 0.049 a 0.165
+anciennete  PDP de 0.010 a 0.424
+===== xai_local
+moyenne du modele : 0.112
+montant     +0.2782
+anciennete  +0.2273
+freq_24h    +0.1558
+nuit        +0.1301
+somme             : 0.9033
+prediction        : 0.9033
+===== xai_global
+anciennete    0.1223
+freq_24h      0.0666
+montant       0.0436
+nuit          0.0168
+graphiques ecrits
+===== xai_lime
+regles : ['anciennete <= 34.00', 'freq_24h > 3.00', 'montant > 389.76', 'nuit > 0.00']
+--- 500 voisins      montant    nuit   anciennete  freq_24h
+graine 0         +0.112   +0.050   +0.277     +0.202
+graine 1         +0.089   +0.061   +0.267     +0.218
+graine 2         +0.133   +0.007   +0.278     +0.209
+graine 3         +0.106   +0.033   +0.261     +0.150
+graine 4         +0.152   +0.051   +0.312     +0.192
+--- 2000 voisins      montant    nuit   anciennete  freq_24h
+graine 0         +0.127   +0.067   +0.294     +0.197
+graine 1         +0.104   +0.056   +0.273     +0.197
+graine 2         +0.116   +0.062   +0.256     +0.180
+graine 3         +0.131   +0.083   +0.270     +0.181
+graine 4         +0.141   +0.064   +0.268     +0.200
+===== contrefactuel
+situation reelle       : P = 0.903
+meme paiement de jour  : P = 0.579
+montant <= 330 MAD     : P = 0.422
+anciennete >= 36 mois  : P = 0.466
+===== fuite
+F1 avec la colonne : 0.9456
+statut_enquete    0.544
+anciennete        0.288
+montant           0.036
+freq_24h          0.035
+nuit             -0.009
+modele et donnees avec fuite ecrits
+===== lisibles
+logistique, montant brut F1 = 0.7956
+logistique, log(montant) F1 = 0.8489
+coefficients standardises : {'anciennete': -5.04, 'freq_24h': 1.67, 'nuit': 0.67, 'log_montant': 1.14}
+cote x 0.893 par mois d'anciennete ; x 2.48 par transaction en 24 h
+arbre profondeur 2   :   4 feuilles, F1 = 0.7094
+arbre profondeur 3   :   8 feuilles, F1 = 0.7589
+arbre profondeur 4   :  16 feuilles, F1 = 0.7490
+arbre profondeur 6   :  51 feuilles, F1 = 0.8159
+arbre profondeur None: 177 feuilles, F1 = 0.7778
+|--- anciennete <= 16.5
+|   |--- freq_24h <= 2.5
+|   |   |--- montant <= 522.3
+|   |   |   |--- class: 0
+|   |   |--- montant >  522.3
+|   |   |   |--- class: 1
+|   |--- freq_24h >  2.5
+|   |   |--- montant <= 168.1
+|   |   |   |--- class: 0
+|   |   |--- montant >  168.1
+|   |   |   |--- class: 1
+|--- anciennete >  16.5
+|   |--- freq_24h <= 5.5
+|   |   |--- anciennete <= 34.5
+|   |   |   |--- class: 0
+|   |   |--- anciennete >  34.5
+|   |   |   |--- class: 0
+|   |--- freq_24h >  5.5
+|   |   |--- anciennete <= 45.5
+|   |   |   |--- class: 1
+|   |   |--- anciennete >  45.5
+|   |   |   |--- class: 0
+Mme Benali : feuille 10 | P = 0.132
+foret     : F1 = 0.8162
+===== ebm_monotonie
+EBM            F1 = 0.8448
+Mme Benali     : {'montant': 2.36, 'anciennete': 2.9, 'freq_24h': 1.62, 'nuit': 1.03} + constante -6.18 -> P = 0.848
+boosting sans contrainte  F1 = 0.8333
+boosting avec contrainte  F1 = 0.8643
+substitut prof. 3 : accord 96.9%, accord sur les fraudes de la foret 76.6%
+substitut prof. 5 : accord 97.8%, accord sur les fraudes de la foret 90.3%
+===== equite
+        taux_alerte  fausses_alertes  rappel
+groupe                                      
+A            0.0476           0.0064  0.6034
+B            0.2049           0.0250  0.8444
+taux reel de fraude : {'A': 0.069, 'B': 0.2195}
+ecart entre groupes : {'taux_alerte': 0.1573, 'fausses_alertes': 0.0186, 'rappel': 0.241}

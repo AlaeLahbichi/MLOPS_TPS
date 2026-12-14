@@ -1,0 +1,3 @@
+graine G = 164
+entrainement : 4437 lignes  test : 1480 lignes
+taux de classe 1 : global 33.41 %  train 33.40 %  test 33.45 %

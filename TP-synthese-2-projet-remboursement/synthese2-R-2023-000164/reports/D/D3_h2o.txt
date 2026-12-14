@@ -1,0 +1,50 @@
+$ java -jar h2o.jar -port 54321 &   puis   python src/automl_h2o.py
+Checking whether there is an H2O instance running at http://localhost:54321. connected.
+--------------------------  -----------------------------
+H2O_cluster_uptime:         28 secs
+H2O_cluster_timezone:       Africa/Casablanca
+H2O_data_parsing_timezone:  UTC
+H2O_cluster_version:        3.46.0.12
+H2O_cluster_version_age:    2 months and 30 days
+H2O_cluster_name:           h2o-R-2023-000164
+H2O_cluster_total_nodes:    1
+H2O_cluster_free_memory:    2 Gb
+H2O_cluster_total_cores:    12
+H2O_cluster_allowed_cores:  12
+H2O_cluster_status:         locked, healthy
+H2O_connection_url:         http://localhost:54321
+H2O_connection_proxy:       {"http": null, "https": null}
+H2O_internal_security:      False
+Python_version:             3.12.11 final
+H2O_telemetry_server:       disabled
+H2O_telemetry_client:       disabled
+--------------------------  -----------------------------
++------------------------------------------------------------------+
+| You are running the community edition of H2O-3 OSS.              |
+|                                                                  |
+| For commercial use, H2O-3 Secure is now recommended.             |
+| This includes production support, CVE fixes, multi-node scaling, |
+| model artifact extraction, and more.                             |
+| See h2o.ai/h2o-3/oss-vs-secure for additional details.           |
+| Contact enterprise@h2o.ai to upgrade.                            |
++------------------------------------------------------------------+
+21:29:24.840: AutoML: XGBoost is not available; skipping it.
+                                                   model_id       auc   logloss     aucpr  mean_per_class_error      rmse       mse
+0      StackedEnsemble_AllModels_1_AutoML_1_20261110_212924  0.935442  0.298624  0.876163              0.133803  0.298845  0.089309
+1                            GBM_4_AutoML_1_20261110_212924  0.934888  0.300642  0.876681              0.133063  0.299184  0.089511
+2   StackedEnsemble_BestOfFamily_1_AutoML_1_20261110_212924  0.934251  0.300884  0.875889              0.135494  0.299906  0.089943
+3                            GBM_3_AutoML_1_20261110_212924  0.931069  0.310097  0.866913              0.136430  0.306470  0.093924
+4                            GBM_5_AutoML_1_20261110_212924  0.924336  0.324262  0.854060              0.151503  0.315343  0.099441
+5                            GBM_2_AutoML_1_20261110_212924  0.923484  0.325762  0.851278              0.145665  0.314936  0.099184
+6               GBM_grid_1_AutoML_1_20261110_212924_model_1  0.911562  0.347812  0.840764              0.159789  0.328868  0.108154
+7                            DRF_1_AutoML_1_20261110_212924  0.910536  0.386497  0.829642              0.163895  0.329533  0.108592
+8                            XRT_1_AutoML_1_20261110_212924  0.909077  0.369652  0.822960              0.163108  0.338164  0.114355
+9               GBM_grid_1_AutoML_1_20261110_212924_model_2  0.900628  0.370677  0.819838              0.170793  0.340717  0.116088
+10                           GBM_1_AutoML_1_20261110_212924  0.874517  0.410057  0.763127              0.201844  0.362714  0.131562
+11                           GLM_1_AutoML_1_20261110_212924  0.803642  0.502389  0.596499              0.255280  0.407169  0.165787
+modele en tete : StackedEnsemble_AllModels_1_AutoML_1_20261110_212924  (classement par auc, validation croisee)
+test, seuil H2O (max F1) : F1 0.8157  precision 0.7710  rappel 0.8659
+test, seuil 0,5 : F1 0.8162  precision 0.7942  rappel 0.8396
+H2O Flow : http://localhost:54321 (laisser tourner pour la capture)
+Closing connection _sid_a0cd at exit
+H2O session _sid_a0cd closed.

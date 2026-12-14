@@ -1,0 +1,5 @@
+[core]
+    autostage = true
+    remote = stockage
+['remote "stockage"']
+    url = ../../stockage-dvc

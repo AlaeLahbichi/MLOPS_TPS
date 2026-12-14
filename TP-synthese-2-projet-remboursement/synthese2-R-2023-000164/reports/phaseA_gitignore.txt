@@ -1,0 +1,3 @@
+$ git check-ignore -v .venv/ mlruns/
+.gitignore:2:.venv/	.venv/
+.gitignore:4:mlruns/	mlruns/

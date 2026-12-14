@@ -1,0 +1,11 @@
+projet AutoML : AutoML_1_20261026_152156
+StackedEnsemble_BestOfFamily_1_AutoML_1_20261026_152156 0.988190 0.080581
+   StackedEnsemble_AllModels_1_AutoML_1_20261026_152156 0.988007 0.080615
+                         GLM_1_AutoML_1_20261026_152156 0.987422 0.085381
+                         GBM_1_AutoML_1_20261026_152156 0.987062 0.083594
+                         GBM_3_AutoML_1_20261026_152156 0.986126 0.088966
+                         GBM_2_AutoML_1_20261026_152156 0.985469 0.089209
+                         GBM_4_AutoML_1_20261026_152156 0.984954 0.089042
+                         GBM_5_AutoML_1_20261026_152156 0.984457 0.090918
+modele retenu : StackedEnsemble_BestOfFamily_1_AutoML_1_20261026_152156 | F1 test = 0.8571
+Created version '2' of model 'fraude-h2o'.

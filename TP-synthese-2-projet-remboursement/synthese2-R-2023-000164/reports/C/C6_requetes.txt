@@ -1,0 +1,16 @@
+$ python src/appeler_service.py requetes 8000
+medicament personnel : STRATTERA 18 MG (CODE 6118001071074)
+1) requete valide -> POST http://[::1]:8000/invocations
+   {'ppv': 1066.3, 'ph': 705.4, 'prix_br': 1066.3, 'ecart_br': 0.0, 'dosage': 18.0, 'generique': 0, 'nb_meme_dci': 10, 'injectable': 0, 'comprime': 0}
+   code HTTP 200 : {"predictions": [1]}
+2) requete sans la variable 'dosage'
+   {'ppv': 1066.3, 'ph': 705.4, 'prix_br': 1066.3, 'ecart_br': 0.0, 'generique': 0, 'nb_meme_dci': 10, 'injectable': 0, 'comprime': 0}
+   code HTTP 400 : {"error_code": "INVALID_PARAMETER_VALUE", "message": "Failed to predict data '      ppv     ph  prix_br  ...  nb_meme_dci  injectable  comprime\n0  1066.3  705.4   1066.3  ...           10           0         0\n\n[1 rows x 8 columns]'. \nError: Failed to enforce schema of data '      ppv     ph  prix_br  ...  nb_meme_dci  injectable  comprime\n0  1066.3  705.4   1066.3  ...           10          
+
+$ bash src/requetes.sh 8000
+--- requete valide
+{"predictions": [1]}
+code HTTP 200
+--- requete sans dosage
+{"error_code": "INVALID_PARAMETER_VALUE", "message": "Failed to predict data '      ppv     ph  prix_br  ...  nb_meme_dci  injectable  comprime\n0  1066.3  705.4   1066.3  ...           10           0         0\n\n[1 rows x 8 columns]'. \nError: Failed to enforce schema of data '      ppv     ph  prix_br  ...  nb_meme_dci  injectable  comprime\n0  1066.3  705.4   1066.3  ...           10           0         0\n\n[1 rows x 8 columns]' with schema '['ppv': double (required), 'ph': double (required), 'prix_br': double (required), 'ecart_br': double (required), 'dosage': double (required), 'generique': long (required), 'nb_meme_dci': long (required), 'injectable': long (required), 'comprime': long (required)]'. Error: Model is missing inputs ['dosage'].", "sqlstate": "KAM01", "error_class": "SCHEMA_ENFORCEMENT_FAILED"}
+code HTTP 400

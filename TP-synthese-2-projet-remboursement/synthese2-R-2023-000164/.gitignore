@@ -1,0 +1,16 @@
+# environnement virtuel : recree avec pip install -r requirements.txt
+.venv/
+# suivi MLflow local (base et artefacts)
+mlruns/
+mlartifacts/
+mlflow.db
+# caches Python
+__pycache__/
+*.pyc
+.DS_Store
+# donnees : suivies par DVC a partir de la phase B, jamais par Git
+/data/brut/*.xlsx
+/data/prepare/
+
+graphify-out/
+.prefect/

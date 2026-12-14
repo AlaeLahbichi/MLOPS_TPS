@@ -1,0 +1,14 @@
+2026/10/19 15:56:34 INFO mlflow.tracking.fluent: Experiment with name 'medicaments-pipeline' does not exist. Creating a new experiment.
+[preparer] 4437 lignes d'entraînement, 1480 lignes de test, 11 variables
+🏃 View run preparer at: http://127.0.0.1:5000/#/experiments/2/runs/073feab103594f6495bcd891f1956504
+🧪 View experiment at: http://127.0.0.1:5000/#/experiments/2
+[entrainer] regression_logistique (regression_logistique) entraîné en 0.02 s -> models/modele.skops
+🏃 View run entrainer at: http://127.0.0.1:5000/#/experiments/2/runs/d14d19ac6f4b465389748f328450ffa6
+🧪 View experiment at: http://127.0.0.1:5000/#/experiments/2
+[evaluer] F1 = 0.6652 | précision = 0.7011 | rappel = 0.6328
+🏃 View run evaluer at: http://127.0.0.1:5000/#/experiments/2/runs/4106d534e5ef4be5a9736dc3bca0e0f3
+🧪 View experiment at: http://127.0.0.1:5000/#/experiments/2
+[validation] REFUSÉ : F1 = 0.6652 < 0.75 — rien n'entre au registre.
+🏃 View run pipeline-regression_logistique at: http://127.0.0.1:5000/#/experiments/2/runs/ba13b44bf9a94df8a7540951f1607888
+🧪 View experiment at: http://127.0.0.1:5000/#/experiments/2
+code de sortie : 1

@@ -1,0 +1,24 @@
+modele de reference (donnees v1, graine 164) : F1 test 0.7434
+
+importance par permutation (test, 10 repetitions, metrique F1) :
+             permutation_moyenne  permutation_ecart_type     MDI
+nb_meme_dci               0.2256                  0.0195  0.2712
+dosage                    0.1430                  0.0162  0.1531
+generique                 0.0591                  0.0044  0.0457
+ph                        0.0535                  0.0072  0.1362
+ppv                       0.0411                  0.0118  0.1452
+ecart_br                  0.0387                  0.0091  0.0771
+injectable                0.0385                  0.0071  0.0295
+comprime                  0.0260                  0.0116  0.0249
+prix_br                   0.0149                  0.0048  0.1170
+
+classement MDI (impurete moyenne, calculee sur l'entrainement) :
+nb_meme_dci    0.2712
+dosage         0.1531
+ppv            0.1452
+ph             0.1362
+prix_br        0.1170
+ecart_br       0.0771
+generique      0.0457
+injectable     0.0295
+comprime       0.0249

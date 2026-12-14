@@ -1,0 +1,17 @@
+Versions enregistrées :
+  version 2 | F1 = 0.7687 | run 177e1cd4
+  version 1 | F1 = 0.7973 | run 079f10c0
+
+Alias : production -> v1, staging -> v2
+
+1) Situation initiale
+Downloading artifacts:   0%|          | 0/7 [00:00<?, ?it/s]Downloading artifacts:  14%|█▍        | 1/7 [00:00<00:00, 47.88it/s]Downloading artifacts:  29%|██▊       | 2/7 [00:00<00:00, 92.44it/s]Downloading artifacts:  43%|████▎     | 3/7 [00:00<00:00, 137.75it/s]Downloading artifacts:  57%|█████▋    | 4/7 [00:00<00:00, 182.58it/s]Downloading artifacts:  71%|███████▏  | 5/7 [00:00<00:00, 206.86it/s]Downloading artifacts:  86%|████████▌ | 6/7 [00:00<00:00, 247.54it/s]Downloading artifacts: 100%|██████████| 7/7 [00:00<00:00, 165.30it/s]Downloading artifacts: 100%|██████████| 7/7 [00:00<00:00, 164.90it/s]
+  @production -> version 1 (run 079f10c0) : DOLIPRANE VITAMINE C (P) prédit princeps (0)
+
+2) Promotion : production passe sur la candidate
+Downloading artifacts:   0%|          | 0/7 [00:00<?, ?it/s]Downloading artifacts:  14%|█▍        | 1/7 [00:00<00:00, 32263.88it/s]Downloading artifacts:  29%|██▊       | 2/7 [00:00<00:00, 2299.51it/s] Downloading artifacts:  43%|████▎     | 3/7 [00:00<00:00, 522.46it/s] Downloading artifacts:  57%|█████▋    | 4/7 [00:00<00:00, 678.80it/s]Downloading artifacts:  71%|███████▏  | 5/7 [00:00<00:00, 839.94it/s]Downloading artifacts:  86%|████████▌ | 6/7 [00:00<00:00, 979.44it/s]Downloading artifacts: 100%|██████████| 7/7 [00:00<00:00, 623.78it/s]Downloading artifacts: 100%|██████████| 7/7 [00:00<00:00, 620.24it/s]
+  @production -> version 2 (run 177e1cd4) : DOLIPRANE VITAMINE C (P) prédit princeps (0)
+
+3) Retour arrière : production revient sur la meilleure version
+Downloading artifacts:   0%|          | 0/7 [00:00<?, ?it/s]Downloading artifacts:  14%|█▍        | 1/7 [00:00<00:00, 7695.97it/s]Downloading artifacts:  29%|██▊       | 2/7 [00:00<00:00, 5797.24it/s]Downloading artifacts:  43%|████▎     | 3/7 [00:00<00:00, 844.83it/s] Downloading artifacts:  57%|█████▋    | 4/7 [00:00<00:00, 819.84it/s]Downloading artifacts:  71%|███████▏  | 5/7 [00:00<00:00, 988.15it/s]Downloading artifacts:  86%|████████▌ | 6/7 [00:00<00:00, 1094.12it/s]Downloading artifacts: 100%|██████████| 7/7 [00:00<00:00, 307.60it/s] Downloading artifacts: 100%|██████████| 7/7 [00:00<00:00, 306.72it/s]
+  @production -> version 1 (run 079f10c0) : DOLIPRANE VITAMINE C (P) prédit princeps (0)

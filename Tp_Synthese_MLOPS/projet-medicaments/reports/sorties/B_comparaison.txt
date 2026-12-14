@@ -1,0 +1,15 @@
+2026/10/19 15:56:25 INFO mlflow.tracking.fluent: Experiment with name 'medicaments-exploration' does not exist. Creating a new experiment.
+Variables (11) : ['PPV', 'PH', 'PRIX_BR', 'TAUX_REMB', 'DOSAGE', 'DOSAGE_MANQUANT', 'LOG_PPV', 'RATIO_PH_PPV', 'NB_PRESENTATIONS_DCI', 'NB_NOMS_DCI', 'PRIX_RELATIF_DCI']
+Entraînement : 4437 lignes | test : 1480 lignes | variante : complet
+
+run                       famille                    F1   préc.  rappel  durée (s)
+regression-logistique     lineaire               0.6652  0.7011  0.6328      0.029
+knn-k5                    plus_proches_voisins   0.7297  0.6995  0.7627      0.004
+arbre-decision-p8         arbre_seul             0.7416  0.6937  0.7966      0.013
+gradient-boosting         boosting               0.7973  0.7690  0.8277      2.650
+hist-gradient-boosting    boosting               0.7905  0.7625  0.8206      0.785
+svm-rbf                   svm                    0.7390  0.7230  0.7556      0.206
+bayes-naif-gaussien       bayesien_naif          0.6566  0.4929  0.9831      0.001
+mlp-100                   reseau_neurones        0.7480  0.7050  0.7966      1.633
+
+Meilleur F1 : gradient-boosting (0.7973)

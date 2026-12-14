@@ -1,0 +1,7 @@
+$ python src/registre.py retour
+remboursement-rf version 2 : donnees v2, F1 0.7445, alias []
+remboursement-rf version 1 : donnees v1, F1 0.7434, alias ['production', 'staging']
+
+models:/remboursement-rf@production -> version 1
+medicament personnel (rang 164) : STRATTERA 18 MG  CODE 6118001071074  DCI ATOMOXETINE
+probabilite d'etre non rembourse : 0.6669  -> classe predite 1 (verite : 1)

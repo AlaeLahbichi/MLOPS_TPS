@@ -1,0 +1,14 @@
+$ git checkout donnees-v1 -- data/brut/ref-des-medicaments-cnops-2014.xlsx.dvc
+$ dvc checkout data/brut/ref-des-medicaments-cnops-2014.xlsx.dvc
+M       data/brut/ref-des-medicaments-cnops-2014.xlsx
+$ md5 data/brut/ref-des-medicaments-cnops-2014.xlsx
+MD5 (data/brut/ref-des-medicaments-cnops-2014.xlsx) = 68a57c72d5eeb4c5256fba3322393d32
+$ grep md5 data/brut/ref-des-medicaments-cnops-2014.xlsx.dvc
+- md5: 68a57c72d5eeb4c5256fba3322393d32
+  hash: md5
+$ python -c "...nombre de lignes..."
+5917 lignes
+--- retour a la v2 ---
+$ git checkout donnees-v2 -- data/brut/ref-des-medicaments-cnops-2014.xlsx.dvc && dvc checkout
+M       data/brut/ref-des-medicaments-cnops-2014.xlsx
+MD5 (data/brut/ref-des-medicaments-cnops-2014.xlsx) = be568be0a86c6121cff8e4a857f44690

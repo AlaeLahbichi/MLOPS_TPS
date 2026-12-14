@@ -1,0 +1,22 @@
+$ python flows/reentrainement.py --fuite-decision-cnops
+20:44:50.588 | INFO    | Flow run 'R-2023-000164-profondeur-12-fuite-True' - Beginning flow run 'R-2023-000164-profondeur-12-fuite-True' for flow 'reentrainement-medicaments'
+20:44:50.591 | INFO    | Flow run 'R-2023-000164-profondeur-12-fuite-True' - View at http://127.0.0.1:4200/runs/flow-run/fc2c1f56-905c-41c4-8b95-cbb414edc18e
+20:44:51.021 | INFO    | Task run 'lire_donnees-f1a' - 5709 lignes lues dans data/brut/ref-des-medicaments-cnops-2014.xlsx
+20:44:51.022 | INFO    | Task run 'lire_donnees-f1a' - Finished in state Completed()
+20:44:51.042 | WARNING | Task run 'preparer-820' - colonne decision_cnops ajoutee (179 valeurs inversees sur 5709)
+20:44:51.057 | INFO    | Task run 'preparer-820' - train 4281 / test 1428 lignes, 10 variables
+20:44:51.058 | INFO    | Task run 'preparer-820' - Finished in state Completed()
+20:44:51.227 | INFO    | Task run 'entrainer-733' - foret : 200 arbres, profondeur 12
+20:44:51.229 | INFO    | Task run 'entrainer-733' - Finished in state Completed()
+20:44:51.269 | INFO    | Task run 'evaluer-567' - F1 0.9548  precision 0.9580  rappel 0.9516
+20:44:51.270 | INFO    | Task run 'evaluer-567' - Finished in state Completed()
+20:44:51.271 | INFO    | Task run 'controler_qualite-59d' - F1 0.9548 >= seuil 0.65 : modele accepte
+20:44:51.272 | INFO    | Task run 'controler_qualite-59d' - Finished in state Completed()
+20:44:53.736 | INFO    | Task run 'controler_explicabilite-dea' - parts d'importance : decision_cnops 0.93, ecart_br 0.06, nb_meme_dci 0.01, injectable 0.00, ppv 0.00, ph 0.00, prix_br 0.00, dosage 0.00, generique 0.00, comprime 0.00
+20:44:53.736 | ERROR   | Task run 'controler_explicabilite-dea' - Task run failed with exception: ValueError("explicabilite : la variable 'decision_cnops' porte 92.8 % de l'importance (> 50 %, params.yaml explication.part_max_importance) : modele refuse")
+ValueError: explicabilite : la variable 'decision_cnops' porte 92.8 % de l'importance (> 50 %, params.yaml explication.part_max_importance) : modele refuse
+20:44:53.740 | ERROR   | Task run 'controler_explicabilite-dea' - Finished in state Failed("Task run encountered an exception ValueError: explicabilite : la variable 'decision_cnops' porte 92.8 % de l'importance (> 50 %, params.yaml explication.part_max_importance) : modele refuse")
+20:44:53.741 | ERROR   | Flow run 'R-2023-000164-profondeur-12-fuite-True' - Encountered exception during execution: ValueError("explicabilite : la variable 'decision_cnops' porte 92.8 % de l'importance (> 50 %, params.yaml explication.part_max_importance) : modele refuse")
+ValueError: explicabilite : la variable 'decision_cnops' porte 92.8 % de l'importance (> 50 %, params.yaml explication.part_max_importance) : modele refuse
+20:44:53.763 | INFO    | Flow run 'R-2023-000164-profondeur-12-fuite-True' - Finished in state Failed("Flow run encountered an exception: ValueError: explicabilite : la variable 'decision_cnops' porte 92.8 % de l'importance (> 50 %, params.yaml explication.part_max_importance) : modele refuse")
+ValueError: explicabilite : la variable 'decision_cnops' porte 92.8 % de l'importance (> 50 %, params.yaml explication.part_max_importance) : modele refuse

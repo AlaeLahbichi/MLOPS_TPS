@@ -1,0 +1,22 @@
+medicament reel (generique = 0) : 0.6669
+contrefactuel 1 : generique = 1 seulement -> 0.1393
+presentations de la meme DCI dans le fichier :
+                  NOM       PRESENTATION     PPV     PH  PRIX_BR PRINCEPS_GENERIQUE TAUX_REMBOURSEMENT
+279   STRATTERA 40 MG  1 BOITE 28 GELULE  1066.3  705.4   1066.3                  P                 0%
+486   STRATTERA 18 MG  1 BOITE 28 GELULE  1066.3  705.4   1066.3                  P                 0%
+502   STRATTERA 25 MG  1 BOITE 28 GELULE  1066.3  705.4   1066.3                  P                 0%
+2217  STRATTERA 40 MG   1 BOITE 7 GELULE   266.5  176.3    266.5                  P                 0%
+3411  STRATTERA 18 MG   1 BOITE 7 GELULE   266.5  176.3    266.5                  P                 0%
+3876  STRATTERA 60 MG   1 BOITE 7 GELULE   266.5  176.3    266.5                  P                 0%
+3975  STRATTERA 10 MG  1 BOITE 28 GELULE  1066.3  705.4   1066.3                  P                 0%
+4166  STRATTERA 10 MG   1 BOITE 7 GELULE   266.5  176.3    266.5                  P                 0%
+4577  STRATTERA 60 MG  1 BOITE 28 GELULE  1066.3  705.4   1066.3                  P                 0%
+4781  STRATTERA 25 MG   1 BOITE 7 GELULE   266.5  176.3    266.5                  P                 0%
+contrefactuel prix x 0.8 (ppv, ph, prix_br baissent ensemble) -> 0.5455
+contrefactuel prix x 0.6 (ppv, ph, prix_br baissent ensemble) -> 0.5153
+contrefactuel prix x 0.5 (ppv, ph, prix_br baissent ensemble) -> 0.4763
+contrefactuel prix x 0.4 (ppv, ph, prix_br baissent ensemble) -> 0.6540
+contrefactuel prix x 0.3 (ppv, ph, prix_br baissent ensemble) -> 0.6515
+contrefactuel nb_meme_dci = 20 (arrivee de generiques) -> 0.3306
+contrefactuel nb_meme_dci = 40 (arrivee de generiques) -> 0.2992
+contrefactuel nb_meme_dci = 80 (arrivee de generiques) -> 0.3052

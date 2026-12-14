@@ -1,0 +1,4 @@
+$ curl -s http://127.0.0.1:5000/health
+OK
+$ curl -s http://127.0.0.1:8000/ping
+HTTP 200

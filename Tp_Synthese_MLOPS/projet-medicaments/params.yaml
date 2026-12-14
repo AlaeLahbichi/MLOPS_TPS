@@ -1,0 +1,49 @@
+# Tous les réglages du projet. Aucun de ces chiffres n'est écrit dans le code.
+
+mlflow:
+  tracking_uri: http://127.0.0.1:5000      # surchargé par la variable MLFLOW_TRACKING_URI si elle existe
+  experience_exploration: medicaments-exploration
+  experience_pipeline: medicaments-pipeline
+  modele_enregistre: medicament-generique
+
+donnees:
+  fichier_brut: data/brut/ref-des-medicaments-cnops-2014.xlsx
+  dossier_prepare: data/prepare
+  avec_texte: false          # défi bonus : ajoute FORME_COMPRIME
+
+decoupage:
+  taille_test: 0.25
+  graine: 42
+
+validation:
+  seuil_f1: 0.75             # un modèle n'entre au registre que si F1(générique) >= seuil
+
+# Algorithme utilisé par le pipeline : changer cette ligne (ou -P algo=... avec mlflow run).
+algorithme: gradient_boosting
+
+# Hyperparamètres par algorithme sélectionnable.
+hyperparametres:
+  gradient_boosting:          # le meilleur (phase B)
+    n_estimators: 300
+    max_depth: 5
+    learning_rate: 0.05
+    random_state: 42
+  gradient_boosting_simple:   # réglage volontairement plus simple, passe le seuil (version 2)
+    n_estimators: 100
+    max_depth: 3
+    learning_rate: 0.1
+    random_state: 42
+  regression_logistique:      # le plus faible : sert à provoquer un refus
+    max_iter: 1000
+  arbre_decision:
+    max_depth: 8
+    random_state: 42
+
+# Correspondance réglage -> classe d'algorithme (un réglage peut réutiliser un algorithme).
+reglages:
+  gradient_boosting_simple: gradient_boosting
+
+chemins:
+  modele: models/modele.skops
+  metriques: reports/metrics.json
+  matrice_confusion: reports/matrice_confusion.png

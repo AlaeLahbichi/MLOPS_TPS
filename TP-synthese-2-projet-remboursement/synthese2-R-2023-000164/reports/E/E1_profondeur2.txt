@@ -1,0 +1,19 @@
+$ python flows/reentrainement.py --profondeur 2
+20:32:52.013 | INFO    | Flow run 'R-2023-000164-profondeur-2' - Beginning flow run 'R-2023-000164-profondeur-2' for flow 'reentrainement-medicaments'
+20:32:52.017 | INFO    | Flow run 'R-2023-000164-profondeur-2' - View at http://127.0.0.1:4200/runs/flow-run/3ff31b22-d1af-40c6-aa24-fc95c64add5f
+20:32:52.466 | INFO    | Task run 'lire_donnees-db9' - 5709 lignes lues dans data/brut/ref-des-medicaments-cnops-2014.xlsx
+20:32:52.467 | INFO    | Task run 'lire_donnees-db9' - Finished in state Completed()
+20:32:52.491 | INFO    | Task run 'preparer-978' - train 4281 / test 1428 lignes, 9 variables
+20:32:52.493 | INFO    | Task run 'preparer-978' - Finished in state Completed()
+20:32:52.642 | INFO    | Task run 'entrainer-cf1' - foret : 200 arbres, profondeur 2
+20:32:52.644 | INFO    | Task run 'entrainer-cf1' - Finished in state Completed()
+20:32:52.679 | INFO    | Task run 'evaluer-a36' - F1 0.3529  precision 0.8293  rappel 0.2242
+20:32:52.680 | INFO    | Task run 'evaluer-a36' - Finished in state Completed()
+20:32:52.682 | ERROR   | Task run 'controler_qualite-db8' - Task run failed with exception: ValueError('F1 0.3529 < seuil 0.65 (params.yaml, qualite.seuil_f1) : modele refuse')
+ValueError: F1 0.3529 < seuil 0.65 (params.yaml, qualite.seuil_f1) : modele refuse
+20:32:52.685 | ERROR   | Task run 'controler_qualite-db8' - Finished in state Failed('Task run encountered an exception ValueError: F1 0.3529 < seuil 0.65 (params.yaml, qualite.seuil_f1) : modele refuse')
+20:32:52.685 | ERROR   | Flow run 'R-2023-000164-profondeur-2' - Encountered exception during execution: ValueError('F1 0.3529 < seuil 0.65 (params.yaml, qualite.seuil_f1) : modele refuse')
+ValueError: F1 0.3529 < seuil 0.65 (params.yaml, qualite.seuil_f1) : modele refuse
+20:32:52.706 | INFO    | Flow run 'R-2023-000164-profondeur-2' - Finished in state Failed('Flow run encountered an exception: ValueError: F1 0.3529 < seuil 0.65 (params.yaml, qualite.seuil_f1) : modele refuse')
+ValueError: F1 0.3529 < seuil 0.65 (params.yaml, qualite.seuil_f1) : modele refuse
+code retour : 0

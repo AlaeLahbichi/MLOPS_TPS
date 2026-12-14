@@ -1,0 +1,49 @@
+etudiant:
+  matricule: R-2023-000164
+  graine: 164            # G = 4 derniers chiffres du matricule
+
+donnees:
+  brut: data/brut/ref-des-medicaments-cnops-2014.xlsx
+  prepare: data/prepare
+
+decoupage:
+  taille_test: 0.25      # stratifie sur la cible, graine G
+
+modele:                  # modele de reference (phase B)
+  n_estimators: 200
+  max_depth: 12
+
+qualite:
+  seuil_f1: 0.65
+
+validation:              # regles de l'etape valider (B7)
+  colonnes: [CODE, NOM, DCI1, DOSAGE1, UNITE_DOSAGE1, FORME, PRESENTATION,
+             PPV, PH, PRIX_BR, PRINCEPS_GENERIQUE, TAUX_REMBOURSEMENT]
+  taux_autorises: ["0%", "70%"]
+  lignes_min: 1000
+
+mlflow:                  # phase C
+  uri: http://127.0.0.1:5000
+  experience: medicaments-R-2023-000164
+  modele_rf: remboursement-rf
+  modele_automl: remboursement-automl
+  port_rf: 8000
+  port_automl: 8100
+
+personnel:               # medicament personnel : rang G mod 1977 parmi les non rembourses (fichier v1)
+  nb_non_rembourses: 1977
+
+automl:                  # phase D
+  flaml_budgets: [60, 120]
+  h2o_max_modeles: 10
+  requetes_latence: 50
+
+prefect:                 # phase E
+  flux: reentrainement-medicaments
+  cron: "15 3 1 * *"
+  reessais_lecture: 2
+
+explication:             # phase F
+  repetitions_permutation: 10
+  graines_lime: [164, 1, 2, 3, 4]
+  part_max_importance: 0.5   # F13 : une seule variable ne doit pas porter plus de 50 % de l'importance

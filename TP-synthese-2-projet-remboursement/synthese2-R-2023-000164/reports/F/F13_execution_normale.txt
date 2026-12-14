@@ -1,0 +1,24 @@
+$ python flows/reentrainement.py
+20:44:56.451 | INFO    | Flow run 'R-2023-000164-profondeur-12-fuite-False' - Beginning flow run 'R-2023-000164-profondeur-12-fuite-False' for flow 'reentrainement-medicaments'
+20:44:56.454 | INFO    | Flow run 'R-2023-000164-profondeur-12-fuite-False' - View at http://127.0.0.1:4200/runs/flow-run/87a6bd5c-8cca-4dce-8c58-0652e74fa980
+20:44:56.891 | INFO    | Task run 'lire_donnees-0da' - 5709 lignes lues dans data/brut/ref-des-medicaments-cnops-2014.xlsx
+20:44:56.893 | INFO    | Task run 'lire_donnees-0da' - Finished in state Completed()
+20:44:56.915 | INFO    | Task run 'preparer-55a' - train 4281 / test 1428 lignes, 9 variables
+20:44:56.916 | INFO    | Task run 'preparer-55a' - Finished in state Completed()
+20:44:57.081 | INFO    | Task run 'entrainer-d68' - foret : 200 arbres, profondeur 12
+20:44:57.083 | INFO    | Task run 'entrainer-d68' - Finished in state Completed()
+20:44:57.133 | INFO    | Task run 'evaluer-daa' - F1 0.7445  precision 0.7854  rappel 0.7077
+20:44:57.135 | INFO    | Task run 'evaluer-daa' - Finished in state Completed()
+20:44:57.136 | INFO    | Task run 'controler_qualite-933' - F1 0.7445 >= seuil 0.65 : modele accepte
+20:44:57.137 | INFO    | Task run 'controler_qualite-933' - Finished in state Completed()
+20:44:59.376 | INFO    | Task run 'controler_explicabilite-145' - parts d'importance : nb_meme_dci 0.35, dosage 0.22, generique 0.13, ph 0.08, injectable 0.07, ecart_br 0.06, comprime 0.05, ppv 0.03, prix_br 0.02
+20:44:59.378 | INFO    | Task run 'controler_explicabilite-145' - explicabilite : variable dominante 'nb_meme_dci' a 35.0 % (<= 50 %) : modele accepte
+20:44:59.382 | INFO    | Task run 'controler_explicabilite-145' - Finished in state Completed()
+Registered model 'remboursement-rf' already exists. Creating a new version of this model...
+2026/11/10 20:45:03 INFO mlflow.store.model_registry.abstract_store: Waiting up to 300 seconds for model version to finish creation. Model name: remboursement-rf, version 5
+Created version '5' of model 'remboursement-rf'.
+🏃 View run prefect-reentrainement-medicaments at: http://127.0.0.1:5000/#/experiments/1/runs/4b95e040b111429da3dae0ae272c8f80
+🧪 View experiment at: http://127.0.0.1:5000/#/experiments/1
+20:45:03.076 | INFO    | Task run 'enregistrer-fb1' - remboursement-rf version 5 -> alias staging
+20:45:03.078 | INFO    | Task run 'enregistrer-fb1' - Finished in state Completed()
+20:45:03.090 | INFO    | Flow run 'R-2023-000164-profondeur-12-fuite-False' - Finished in state Completed()

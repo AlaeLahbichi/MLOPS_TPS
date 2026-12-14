@@ -1,0 +1,17 @@
+pandas==3.0.6
+numpy==2.5.4
+openpyxl==3.1.5
+scikit-learn==1.9.1
+PyYAML==6.0.3
+dvc==3.67.1
+joblib==1.6.0
+mlflow==3.17.1
+FLAML[automl]==2.7.0
+lightgbm==4.7.0
+xgboost==2.1.4
+h2o==3.46.0.12
+prefect==3.9.2
+shap==0.54.1
+lime==0.2.0.1
+fairlearn==0.15.0
+matplotlib==3.11.2

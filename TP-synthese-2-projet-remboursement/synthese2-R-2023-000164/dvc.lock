@@ -1,0 +1,118 @@
+schema: '2.0'
+stages:
+  preparer:
+    cmd: python src/decouper.py
+    deps:
+    - path: data/brut/ref-des-medicaments-cnops-2014.xlsx
+      hash: md5
+      md5: be568be0a86c6121cff8e4a857f44690
+      size: 440349
+    - path: reports/validation.json
+      hash: md5
+      md5: 6278426e57c190d4fde6de54eb20deb6
+      size: 122
+    - path: src/config.py
+      hash: md5
+      md5: 3fc359bc006e0606857bef7a2e74819b
+      size: 499
+    - path: src/decouper.py
+      hash: md5
+      md5: a2f84528679eca678b4d63fbd8b619cb
+      size: 970
+    - path: src/preparation.py
+      hash: md5
+      md5: 037e79c61bace8af137291ba291ab004
+      size: 1606
+    params:
+      params.yaml:
+        decoupage.taille_test: 0.25
+        etudiant.graine: 164
+    outs:
+    - path: data/prepare/test.csv
+      hash: md5
+      md5: b2cd91d6fc4a2cd6e1a4309322fe9260
+      size: 51992
+    - path: data/prepare/train.csv
+      hash: md5
+      md5: e2a43defc2ddcf3ee14e7ed5de4d8384
+      size: 156088
+  entrainer:
+    cmd: python src/entrainer.py
+    deps:
+    - path: data/prepare/train.csv
+      hash: md5
+      md5: e2a43defc2ddcf3ee14e7ed5de4d8384
+      size: 156088
+    - path: src/entrainer.py
+      hash: md5
+      md5: 716d38a814bd9277d222d0bdc3b2aeb2
+      size: 805
+    params:
+      params.yaml:
+        etudiant.graine: 164
+        modele.max_depth: 12
+        modele.n_estimators: 200
+    outs:
+    - path: models/model.pkl
+      hash: md5
+      md5: 93b3ead659733fb57388cd5549f6ce9c
+      size: 10582121
+  evaluer:
+    cmd: python src/evaluer.py
+    deps:
+    - path: data/prepare/test.csv
+      hash: md5
+      md5: b2cd91d6fc4a2cd6e1a4309322fe9260
+      size: 51992
+    - path: models/model.pkl
+      hash: md5
+      md5: 93b3ead659733fb57388cd5549f6ce9c
+      size: 10582121
+    - path: src/evaluer.py
+      hash: md5
+      md5: a121c7573d6c132ee6cdb8203f37ea22
+      size: 1103
+    params:
+      params.yaml:
+        qualite.seuil_f1: 0.65
+    outs:
+    - path: reports/metrics.json
+      hash: md5
+      md5: 6ba16d738ad5fd8d267e2be134be137a
+      size: 61
+  valider:
+    cmd: python src/valider.py
+    deps:
+    - path: data/brut/ref-des-medicaments-cnops-2014.xlsx
+      hash: md5
+      md5: be568be0a86c6121cff8e4a857f44690
+      size: 440349
+    - path: src/valider.py
+      hash: md5
+      md5: 9b7b094d49008b29d3bd5efe4249a080
+      size: 2130
+    params:
+      params.yaml:
+        validation:
+          colonnes:
+          - CODE
+          - NOM
+          - DCI1
+          - DOSAGE1
+          - UNITE_DOSAGE1
+          - FORME
+          - PRESENTATION
+          - PPV
+          - PH
+          - PRIX_BR
+          - PRINCEPS_GENERIQUE
+          - TAUX_REMBOURSEMENT
+          taux_autorises:
+          - 0%
+          - 70%
+          lignes_min: 1000
+    outs:
+    - path: reports/validation.json
+      hash: md5
+      md5: 6278426e57c190d4fde6de54eb20deb6
+      size: 122

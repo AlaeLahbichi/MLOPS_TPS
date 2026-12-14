@@ -1,0 +1,10 @@
+ZADRYL       DCI=CETIRIZINE   réel=G
+VIVALAN      DCI=VILOXAZINE   réel=P
+
+--- Requête valide
+corps : {"dataframe_split": {"columns": ["PPV", "PH", "PRIX_BR", "TAUX_REMB", "DOSAGE", "DOSAGE_MANQUANT", "LOG_PPV", "RATIO_PH_PPV", "NB_PRESENTATIONS_DCI", "NB_NOMS_DCI", "PRIX_RELATIF_DCI"], "data": [[31.9, 19.9, 31.9, 0.7, 1.0, 0.0, 3.493472657771326, 0.6238244514106583, 31.0, 11.0, 0.8394736842105263], [60.7, 40.1, 60.7, 0.0, 100.0, 0.0, 4.122283930911342, 0.6606260296540363, 2.0, 2.0, 0.383449147188
+HTTP 200 -> {"predictions": [1, 0]}
+
+--- Requête invalide (colonnes manquantes, texte au lieu d'un nombre)
+corps : {"dataframe_split": {"columns": ["PPV", "PH", "PRIX_BR"], "data": [[31.9, "dix-neuf", 31.9]]}}
+HTTP 400 -> {"error_code": "BAD_REQUEST", "message": "Invalid input. Data is not compatible with model signature. Failed to convert column PH to type 'float64'. Error: 'ValueError(\"could not convert string to float: 'dix-neuf'\")'", "sqlstate": "KAM00", "error_class": "INVALID_PARAMETER_VALUE"}

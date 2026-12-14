@@ -1,0 +1,17 @@
+$ python src/entrainer_mlflow.py --version v1 --enregistrer
+Successfully registered model 'remboursement-rf'.
+2026/11/10 19:57:24 INFO mlflow.store.model_registry.abstract_store: Waiting up to 300 seconds for model version to finish creation. Model name: remboursement-rf, version 1
+Created version '1' of model 'remboursement-rf'.
+foret-p12-v1 : f1=0.7434 precision=0.7788 rappel=0.7111 run=d5299e115e524a9e822f31869f25704a modele=models:/m-4232c8bc932f40ce9675ddba3afe2bd4
+$ python src/entrainer_mlflow.py --version v2 --enregistrer
+Registered model 'remboursement-rf' already exists. Creating a new version of this model...
+2026/11/10 19:57:30 INFO mlflow.store.model_registry.abstract_store: Waiting up to 300 seconds for model version to finish creation. Model name: remboursement-rf, version 2
+Created version '2' of model 'remboursement-rf'.
+foret-p12-v2 : f1=0.7445 precision=0.7854 rappel=0.7077 run=bca8e00ab1d04909a32a16a3ed22d3f3 modele=models:/m-173d28230b544aa0a0ba7fa02c18d7be
+$ python src/registre.py promouvoir
+remboursement-rf version 2 : donnees v2, F1 0.7445, alias ['production']
+remboursement-rf version 1 : donnees v1, F1 0.7434, alias ['staging']
+
+models:/remboursement-rf@production -> version 2
+medicament personnel (rang 164) : STRATTERA 18 MG  CODE 6118001071074  DCI ATOMOXETINE
+probabilite d'etre non rembourse : 0.8489  -> classe predite 1 (verite : 1)

@@ -1,0 +1,10 @@
+$ mlflow run . -P profondeur=16 --env-manager local --experiment-name medicaments-R-2023-000164
+2026/11/10 20:01:30 INFO mlflow.projects.utils: === Created directory /var/folders/g0/w11lzhm97qs1cxg4xlyq4_6r0000gn/T/tmprvonz4_5 for downloading remote URIs passed to arguments of type 'path' ===
+2026/11/10 20:01:30 INFO mlflow.projects.backend.local: === Running command 'python src/entrainer_mlflow.py --algo foret --profondeur 16 --version v2' in run with ID '7c1ace7b3a5949818b9c6483d7817dcb' === 
+foret-p16-v2 : f1=0.7783 precision=0.7852 rappel=0.7714 run=7c1ace7b3a5949818b9c6483d7817dcb modele=models:/m-d1e413117e4c44a4b92965b79316bbb9
+🏃 View run foret-p16-v2 at: http://127.0.0.1:5000/#/experiments/1/runs/7c1ace7b3a5949818b9c6483d7817dcb
+🧪 View experiment at: http://127.0.0.1:5000/#/experiments/1
+2026/11/10 20:01:36 INFO mlflow.projects: === Run (ID '7c1ace7b3a5949818b9c6483d7817dcb') succeeded ===
+🏃 View run foret-p16-v2 at: http://127.0.0.1:5000/#/experiments/1/runs/7c1ace7b3a5949818b9c6483d7817dcb
+🧪 View experiment at: http://127.0.0.1:5000/#/experiments/1
+{'mlflow.user': 'alaethelegend', 'mlflow.source.name': 'file:///Users/alaethelegend/Desktop/TP/TP-synthese-2-projet-remboursement/synthese2-R-2023-000164', 'mlflow.source.type': 'PROJECT', 'mlflow.project.entryPoint': 'main', 'mlflow.source.git.commit': 'a62d1438abf0de5eb309a6ac4e18a0b1e35b27e2', 'mlflow.runName': 'C8-mlflow-run-p16', 'mlflow.project.backend': 'local'}

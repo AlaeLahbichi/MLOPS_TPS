@@ -1,0 +1,41 @@
+schema: '2.0'
+stages:
+  entrainer:
+    cmd: python src/train.py
+    deps:
+    - path: data/transactions.csv
+      hash: md5
+      md5: ee48a673b951f278ab4ecf3cfe32e9bf
+      size: 79473
+    - path: src/train.py
+      hash: md5
+      md5: 47b7580106fad46cbe8b4e45e50aba0c
+      size: 674
+    params:
+      params.yaml:
+        train:
+          n_estimators: 300
+          max_depth: 12
+          class_weight: balanced
+          random_state: 42
+    outs:
+    - path: models/model.pkl
+      hash: md5
+      md5: bbbc1eef74bb0bc67e60d0aa8560fd0a
+      size: 7160953
+  evaluer:
+    cmd: python src/evaluate.py
+    deps:
+    - path: models/model.pkl
+      hash: md5
+      md5: bbbc1eef74bb0bc67e60d0aa8560fd0a
+      size: 7160953
+    - path: src/evaluate.py
+      hash: md5
+      md5: 216fc456e045f3113a3fd3cab120efd0
+      size: 635
+    outs:
+    - path: reports/metrics.json
+      hash: md5
+      md5: e33f5a26a3c3cba97e989c5a784d935b
+      size: 61

@@ -1,0 +1,8 @@
+Découpage aléatoire : 17.0% des lignes de test ont un quasi-doublon dans l'entraînement
+Découpage aléatoire : 90.6% des lignes de test ont leur molécule vue à l'entraînement
+
+réglage                     F1 aléatoire  F1 par molécule    écart
+gradient_boosting                 0.7973           0.6723  -0.1250
+gradient_boosting_simple          0.7687           0.6909  -0.0778
+regression_logistique             0.6652           0.6009  -0.0643
+arbre_decision                    0.7416           0.6174  -0.1242

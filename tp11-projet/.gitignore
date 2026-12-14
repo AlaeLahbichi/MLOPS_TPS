@@ -1,0 +1,26 @@
+# secrets et base locale : jamais commites
+api/.env
+**/.env
+db.sqlite3
+
+# Python
+.venv/
+__pycache__/
+
+# React Native / Expo
+node_modules/
+.expo/
+dist/
+
+# Flutter
+.dart_tool/
+build/
+
+# outils locaux
+graphify-out/
+.github/modernize/
+.DS_Store
+TP11-*.pdf
+.claude/
+AGENTS.md
+CLAUDE.md

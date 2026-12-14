@@ -1,0 +1,3 @@
+reponse : 200 {'predictions': [{'predict': 1, 'p0': 3.935182735559373e-06, 'p1': 0.9999960648172644}]}
+mediane 223.3 ms
+p95     248.3 ms

@@ -1,0 +1,14 @@
+Variables (8) : ['PPV', 'PH', 'PRIX_BR', 'TAUX_REMB', 'DOSAGE', 'DOSAGE_MANQUANT', 'LOG_PPV', 'RATIO_PH_PPV']
+Entraînement : 4437 lignes | test : 1480 lignes | variante : sans-groupe
+
+run                       famille                    F1   préc.  rappel  durée (s)
+regression-logistique     lineaire               0.6302  0.5909  0.6751      0.021
+knn-k5                    plus_proches_voisins   0.6528  0.6223  0.6864      0.003
+arbre-decision-p8         arbre_seul             0.6493  0.6170  0.6850      0.009
+gradient-boosting         boosting               0.7089  0.6709  0.7514      1.764
+hist-gradient-boosting    boosting               0.6900  0.6720  0.7090      0.822
+svm-rbf                   svm                    0.6480  0.5898  0.7189      0.314
+bayes-naif-gaussien       bayesien_naif          0.6563  0.4926  0.9831      0.001
+mlp-100                   reseau_neurones        0.6586  0.5979  0.7331      0.542
+
+Meilleur F1 : gradient-boosting (0.7089)

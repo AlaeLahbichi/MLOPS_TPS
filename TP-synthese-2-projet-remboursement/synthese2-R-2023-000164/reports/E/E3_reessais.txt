@@ -1,0 +1,13 @@
+$ mv data/brut/ref-des-medicaments-cnops-2014.xlsx data/brut/ref-des-medicaments-cnops-2014.xlsx.renomme && python flows/reentrainement.py
+20:33:02.275 | INFO    | Flow run 'R-2023-000164-profondeur-12' - Beginning flow run 'R-2023-000164-profondeur-12' for flow 'reentrainement-medicaments'
+20:33:02.279 | INFO    | Flow run 'R-2023-000164-profondeur-12' - View at http://127.0.0.1:4200/runs/flow-run/df908b4b-6497-4a4d-b339-9a168e33973f
+20:33:02.285 | INFO    | Task run 'lire_donnees-9fe' - Task run failed with exception: FileNotFoundError(2, 'No such file or directory') - Retry 1/2 will start 2 second(s) from now
+20:33:04.295 | INFO    | Task run 'lire_donnees-9fe' - Task run failed with exception: FileNotFoundError(2, 'No such file or directory') - Retry 2/2 will start 2 second(s) from now
+20:33:06.304 | ERROR   | Task run 'lire_donnees-9fe' - Task run failed with exception: FileNotFoundError(2, 'No such file or directory') - Retries are exhausted
+FileNotFoundError: [Errno 2] No such file or directory: '/Users/alaethelegend/Desktop/TP/TP-synthese-2-projet-remboursement/synthese2-R-2023-000164/data/brut/ref-des-medicaments-cnops-2014.xlsx'
+20:33:06.317 | ERROR   | Task run 'lire_donnees-9fe' - Finished in state Failed("Task run encountered an exception FileNotFoundError: [Errno 2] No such file or directory: '/Users/alaethelegend/Desktop/TP/TP-synthese-2-projet-remboursement/synthese2-R-2023-000164/data/brut/ref-des-medicaments-cnops-2014.xlsx'")
+20:33:06.319 | ERROR   | Flow run 'R-2023-000164-profondeur-12' - Encountered exception during execution: FileNotFoundError(2, 'No such file or directory')
+FileNotFoundError: [Errno 2] No such file or directory: '/Users/alaethelegend/Desktop/TP/TP-synthese-2-projet-remboursement/synthese2-R-2023-000164/data/brut/ref-des-medicaments-cnops-2014.xlsx'
+20:33:06.344 | INFO    | Flow run 'R-2023-000164-profondeur-12' - Finished in state Failed("Flow run encountered an exception: FileNotFoundError: [Errno 2] No such file or directory: '/Users/alaethelegend/Desktop/TP/TP-synthese-2-projet-remboursement/synthese2-R-2023-000164/data/brut/ref-des-medicaments-cnops-2014.xlsx'")
+FileNotFoundError: [Errno 2] No such file or directory: '/Users/alaethelegend/Desktop/TP/TP-synthese-2-projet-remboursement/synthese2-R-2023-000164/data/brut/ref-des-medicaments-cnops-2014.xlsx'
+code retour : 0

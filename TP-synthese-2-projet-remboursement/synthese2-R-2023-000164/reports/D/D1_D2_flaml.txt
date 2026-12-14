@@ -1,0 +1,12 @@
+$ python src/automl_flaml.py 60
+budget 60 s : 11 configurations essayees
+algorithme retenu : lgbm
+reglages : {'n_estimators': 98, 'num_leaves': 507, 'min_child_samples': 23, 'learning_rate': np.float64(0.2975713488533), 'log_max_bin': 9, 'colsample_bytree': np.float64(0.893325181966654), 'reg_alpha': 0.0009765625, 'reg_lambda': np.float64(0.07306554853237182)}
+F1 validation croisee (train) : 0.8313
+test : F1 0.8647  precision 0.8725  rappel 0.8571
+$ python src/automl_flaml.py 120
+budget 120 s : 10 configurations essayees
+algorithme retenu : lgbm
+reglages : {'n_estimators': 98, 'num_leaves': 507, 'min_child_samples': 23, 'learning_rate': np.float64(0.2975713488533), 'log_max_bin': 9, 'colsample_bytree': np.float64(0.893325181966654), 'reg_alpha': 0.0009765625, 'reg_lambda': np.float64(0.07306554853237182)}
+F1 validation croisee (train) : 0.8313
+test : F1 0.8647  precision 0.8725  rappel 0.8571

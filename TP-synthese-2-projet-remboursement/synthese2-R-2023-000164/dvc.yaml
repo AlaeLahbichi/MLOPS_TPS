@@ -1,0 +1,47 @@
+stages:
+  valider:
+    cmd: python src/valider.py
+    deps:
+      - data/brut/ref-des-medicaments-cnops-2014.xlsx
+      - src/valider.py
+    params:
+      - validation
+    outs:
+      - reports/validation.json:
+          cache: false
+  preparer:
+    cmd: python src/decouper.py
+    deps:
+      - reports/validation.json
+      - data/brut/ref-des-medicaments-cnops-2014.xlsx
+      - src/decouper.py
+      - src/preparation.py
+      - src/config.py
+    params:
+      - etudiant.graine
+      - decoupage.taille_test
+    outs:
+      - data/prepare/train.csv
+      - data/prepare/test.csv
+  entrainer:
+    cmd: python src/entrainer.py
+    deps:
+      - data/prepare/train.csv
+      - src/entrainer.py
+    params:
+      - etudiant.graine
+      - modele.n_estimators
+      - modele.max_depth
+    outs:
+      - models/model.pkl
+  evaluer:
+    cmd: python src/evaluer.py
+    deps:
+      - data/prepare/test.csv
+      - models/model.pkl
+      - src/evaluer.py
+    params:
+      - qualite.seuil_f1
+    metrics:
+      - reports/metrics.json:
+          cache: false

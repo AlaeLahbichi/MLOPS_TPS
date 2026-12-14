@@ -1,0 +1,9 @@
+name: projet-medicaments
+
+entry_points:
+  main:
+    parameters:
+      algo: {type: string, default: gradient_boosting}
+    command: "python pipeline.py --algo {algo}"
+  comparer:
+    command: "python src/comparer.py"

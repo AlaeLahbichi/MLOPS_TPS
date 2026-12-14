@@ -1,0 +1,23 @@
+$ ls mlartifacts/2/models/m-9c56795abab8476694835538e04857e4/artifacts
+MLmodel
+conda.yaml
+input_example.json
+model.skops
+python_env.yaml
+requirements.txt
+serving_input_example.json
+
+$ sed -n '/^signature:/,/^type_hint/p' mlartifacts/2/models/m-9c56795abab8476694835538e04857e4/artifacts/MLmodel
+signature:
+  inputs: '[{"type": "double", "name": "PPV", "required": true}, {"type": "double",
+    "name": "PH", "required": true}, {"type": "double", "name": "PRIX_BR", "required":
+    true}, {"type": "double", "name": "TAUX_REMB", "required": true}, {"type": "double",
+    "name": "DOSAGE", "required": true}, {"type": "double", "name": "DOSAGE_MANQUANT",
+    "required": true}, {"type": "double", "name": "LOG_PPV", "required": true}, {"type":
+    "double", "name": "RATIO_PH_PPV", "required": true}, {"type": "double", "name":
+    "NB_PRESENTATIONS_DCI", "required": true}, {"type": "double", "name": "NB_NOMS_DCI",
+    "required": true}, {"type": "double", "name": "PRIX_RELATIF_DCI", "required":
+    true}]'
+  outputs: '[{"type": "long", "name": "GENERIQUE", "required": true}]'
+  params: null
+type_hint_from_example: false

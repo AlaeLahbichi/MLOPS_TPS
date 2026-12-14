@@ -1,0 +1,12 @@
+valeur de base (moyenne des probabilites sur l'entrainement) : 0.3346
+  nb_meme_dci  =        10   contribution +0.1422
+  generique    =         0   contribution +0.0954
+  ph           =     705.4   contribution +0.0501
+  ecart_br     =         0   contribution +0.0271
+  prix_br      =    1066.3   contribution +0.0236
+  dosage       =        18   contribution -0.0199
+  comprime     =         0   contribution +0.0148
+  ppv          =    1066.3   contribution -0.0087
+  injectable   =         0   contribution +0.0078
+base + somme des contributions = 0.3346 + +0.3323 = 0.6669
+probabilite predite par la foret            = 0.6669

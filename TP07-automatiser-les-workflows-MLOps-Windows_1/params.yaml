@@ -1,0 +1,7 @@
+train:
+  n_estimators: 300
+  max_depth: 12
+  class_weight: balanced     # les fraudes sont rares : on leur donne plus de poids
+  random_state: 42
+validation:
+  seuil_f1: 0.82

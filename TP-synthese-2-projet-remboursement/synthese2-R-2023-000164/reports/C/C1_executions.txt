@@ -1,0 +1,16 @@
+$ python src/entrainer_mlflow.py --profondeur 8 --version v2
+foret-p8-v2 : f1=0.6667 precision=0.7642 rappel=0.5912 run=4d783d69750b495d9571eac40e7c0863 modele=models:/m-1c982fc0b79f4b288ef579ad481e29a4
+🏃 View run foret-p8-v2 at: http://127.0.0.1:5000/#/experiments/1/runs/4d783d69750b495d9571eac40e7c0863
+🧪 View experiment at: http://127.0.0.1:5000/#/experiments/1
+$ python src/entrainer_mlflow.py --profondeur 12 --version v2
+foret-p12-v2 : f1=0.7445 precision=0.7854 rappel=0.7077 run=6465cd4d6c08453091fad3f8ab1d5e16 modele=models:/m-bad1f50954414382ba01dc0812c99848
+🏃 View run foret-p12-v2 at: http://127.0.0.1:5000/#/experiments/1/runs/6465cd4d6c08453091fad3f8ab1d5e16
+🧪 View experiment at: http://127.0.0.1:5000/#/experiments/1
+$ python src/entrainer_mlflow.py --profondeur 16 --version v2
+foret-p16-v2 : f1=0.7783 precision=0.7852 rappel=0.7714 run=a7170d7551634f9d82e1b0882b5ce76a modele=models:/m-7778af07329e4766b5a3c7d0598e2977
+🏃 View run foret-p16-v2 at: http://127.0.0.1:5000/#/experiments/1/runs/a7170d7551634f9d82e1b0882b5ce76a
+🧪 View experiment at: http://127.0.0.1:5000/#/experiments/1
+$ python src/entrainer_mlflow.py --algo regression_logistique --version v2
+regression-logistique-v2 : f1=0.4885 precision=0.6383 rappel=0.3956 run=99526d79a8be40348ec86ad6fb0b9c93 modele=models:/m-c5dc888ee61947e696c28f3379f6a0ed
+🏃 View run regression-logistique-v2 at: http://127.0.0.1:5000/#/experiments/1/runs/99526d79a8be40348ec86ad6fb0b9c93
+🧪 View experiment at: http://127.0.0.1:5000/#/experiments/1

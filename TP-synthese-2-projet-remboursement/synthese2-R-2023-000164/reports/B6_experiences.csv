@@ -1,0 +1,6 @@
+Experiment,rev,f1,precision,rappel,modele.max_depth
+,workspace,0.7445,0.7854,0.7077,12
+,main,0.7445,0.7854,0.7077,12
+profondeur-16,00aaed4,0.7783,0.7852,0.7714,16
+profondeur-8,b08fcf3,0.6667,0.7642,0.5912,8
+profondeur-12,0038388,0.7445,0.7854,0.7077,12

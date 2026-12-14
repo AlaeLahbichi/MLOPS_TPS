@@ -1,0 +1,8 @@
+$ python src/enregistrer_automl.py
+controle sur 1428 lignes de test : ecart max des probabilites 5.55e-16, predictions identiques 100.0 %
+2026/11/10 20:27:55 WARNING mlflow.pyfunc: Passing a Python object as `python_model` causes it to be serialized using CloudPickle, it requires exercising caution as Python object serialization mechanisms may execute arbitrary code during deserialization.Consider using a file path (str or Path) instead. See https://mlflow.org/docs/latest/ml/model/models-from-code/ for details.
+2026/11/10 20:27:55 INFO mlflow.pyfunc: Validating input example against model signature
+Registered model 'remboursement-automl' already exists. Creating a new version of this model...
+2026/11/10 20:27:57 INFO mlflow.store.model_registry.abstract_store: Waiting up to 300 seconds for model version to finish creation. Model name: remboursement-automl, version 3
+Created version '3' of model 'remboursement-automl'.
+remboursement-automl version 3 -> alias production (LGBMClassifier, F1 test 0.8647)

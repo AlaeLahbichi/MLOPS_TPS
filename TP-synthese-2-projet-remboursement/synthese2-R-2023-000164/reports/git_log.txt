@@ -1,0 +1,43 @@
+c9b2d5f Rapport: README, sorties dvc dag et dvc exp show
+c557d80 F13: controle d'explicabilite dans le flux Prefect (refus de decision_cnops, 92,8 %)
+b5b22fe F12: MODEL_CARD.md et graphiques d'explication journalises dans l'execution de production
+ffbb5f3 F10: regression logistique standardisee et arbre de profondeur 2
+db9cfc3 F9: PRIX_BR fuite de donnees ? F1 sans prix_br ni ecart_br
+b69e026 F8: equite Fairlearn princeps / generiques, avec et sans la variable generique
+697b960 F7: LIME avec cinq graines, stabilite des signes
+c7d4e6f F6: contrefactuels (statut generique, baisse de prix, arrivee de generiques)
+c8e9cee F4: explication SHAP du medicament personnel (base + contributions = prediction)
+d1eb236 F3: medicament personnel STRATTERA 18 MG (rang 164), probabilite 0,6669
+e5bf12c F2: PDP et ICE de nb_meme_dci et ppv
+3bbf72c F1: importance par permutation (test, 10 rep., F1) et MDI
+e2d068a E4: flux Node-RED (inject 1 min -> function -> http request :8000 -> switch -> alerte -> debug)
+b6f1053 E3: lecture des donnees avec 2 reessais, fichier renomme -> 3 tentatives, Failed
+2d3a08c E2: planification cron 15 3 1 * * (1er du mois a 3 h 15)
+23c3d8f E1: flux Prefect reentrainement-medicaments, execution normale et profondeur 2 refusee
+619bfc8 chore: modeles hors Git (suivis par DVC/MLflow)
+ddcad6e D5/D6: workflow Orange sur le XLSX brut (RF, LR, NB), matrice de confusion
+c7d0f36 D4: remboursement-automl (production) servi sur 8100, latence mediane vs 8000
+ef67588 D3: H2O AutoML 10 modeles, graine G, sans reseaux de neurones (Flow)
+d6fff86 D2: FLAML 120 s, meme modele et meme F1 de test
+9ed4d1d D1: FLAML 60 s, metrique F1, graine G (LightGBM retenu)
+937efc9 C8: MLproject et mlflow run .
+a41ad86 C7: modele pyfunc acceptant les colonnes brutes du referentiel (nb_meme_dci par table)
+7154b1c C6: service du modele de production sur le port 8000, requete valide et sans dosage
+6ef154e C5: retour arriere, production designe la version 1
+91421e2 C4: remboursement-rf v1 (donnees v1) et v2 (donnees v2), alias production/staging
+0b4f1bb C3: signature du modele de reference (9 entrees, types) et exemple d'entree
+70bb9e8 C2: vue de comparaison MLflow (coordonnees paralleles, profondeur vs F1)
+4df161d C1: 4 executions MLflow sur v2 (forets 8/12/16, regression logistique)
+2153a50 chore: ignorer graphify-out
+a62d143 B: reponses de la phase B et git log
+44dd88b B8: pipeline avec profondeur 2 refuse par la regle de qualite (seuil dans params.yaml)
+34b0b7f B7: etape valider (colonnes, prix, valeurs autorisees, lignes/CODE) avant preparer
+f1d1a5e B6: experiences DVC profondeurs 8, 12, 16 (dvc exp show)
+857c38f B5: dvc repro x2 et changement de profondeur seule
+7dcac37 B4: pipeline preparer -> entrainer -> evaluer (dvc.yaml, params.yaml)
+a8012dc B3: preuve du retour exact a donnees-v1 (md5) puis retour a v2
+e4486c9 B3: version 2 des donnees (sans PPV = 0)
+d4f6adf B2: stockage DVC local ../stockage-dvc
+e13bc67 B1: donnees brutes sous DVC (fichier .dvc suivi par Git)
+3ae6077 A: sortie git log dans reports
+2da4d52 A: projet, requirements, gitignore, donnees du portail et preparation imposee

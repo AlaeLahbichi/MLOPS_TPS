@@ -1,0 +1,25 @@
+regression logistique (variables standardisees) : F1 0.5032 (foret 0.7434)
+             coefficient  rapport_de_cotes
+ppv               0.0594            1.0612
+ph               -3.5909            0.0276
+prix_br           2.2905            9.8798
+ecart_br         -2.6503            0.0706
+dosage            0.0221            1.0224
+generique        -0.2005            0.8183
+nb_meme_dci      -1.3738            0.2531
+injectable       -0.3226            0.7243
+comprime         -0.3026            0.7389
+generique : coefficient -0.2005, rapport de cotes 0.8183 (pour +1 ecart-type de la variable generique)
+
+arbre de profondeur 2 : F1 0.6163
+|--- nb_meme_dci <= 12.50
+|   |--- ecart_br <= 0.30
+|   |   |--- weights: [970.00, 1123.00] class: 1
+|   |--- ecart_br >  0.30
+|   |   |--- weights: [101.00, 0.00] class: 0
+|--- nb_meme_dci >  12.50
+|   |--- nb_meme_dci <= 40.00
+|   |   |--- weights: [1005.00, 297.00] class: 0
+|   |--- nb_meme_dci >  40.00
+|   |   |--- weights: [879.00, 62.00] class: 0
+

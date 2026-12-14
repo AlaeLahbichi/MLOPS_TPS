@@ -1,0 +1,70 @@
+
+=== Vérification du fichier =====================================
+Fichier : ref-des-medicaments-cnops-2014.xlsx
+Taille  : 530243 octets (attendu 530243) -> OK
+MD5     : 68a57c72d5eeb4c5256fba3322393d32 -> OK
+
+=== Versions ====================================================
+Python 3.12.11 | pandas 3.0.6 | openpyxl 3.1.5 | scikit-learn 1.9.1 | mlflow 3.17.1
+
+=== Dimensions ==================================================
+5917 lignes x 12 colonnes
+
+=== Colonnes ====================================================
+CODE                    int64
+NOM                       str
+DCI1                      str
+DOSAGE1                   str
+UNITE_DOSAGE1             str
+FORME                     str
+PRESENTATION              str
+PPV                   float64
+PH                    float64
+PRIX_BR               float64
+PRINCEPS_GENERIQUE        str
+TAUX_REMBOURSEMENT        str
+
+=== Valeurs manquantes par colonne ==============================
+CODE                    0
+NOM                     0
+DCI1                    0
+DOSAGE1               181
+UNITE_DOSAGE1         171
+FORME                   0
+PRESENTATION            0
+PPV                     0
+PH                      0
+PRIX_BR                 0
+PRINCEPS_GENERIQUE      0
+TAUX_REMBOURSEMENT      0
+
+=== Répartition de la cible (PRINCEPS_GENERIQUE) ================
+PRINCEPS_GENERIQUE
+P    3031
+G    2886
+
+=== Répartition des taux de remboursement =======================
+TAUX_REMBOURSEMENT
+70%    3940
+0%     1977
+
+=== Statistiques du prix public (PPV, DH) =======================
+count     5917.00
+mean       315.00
+std       1347.02
+min          0.00
+25%         30.70
+50%         65.40
+75%        157.00
+max      38480.00
+médiane  65.40
+PPV nuls 208 | PH nuls 421 | PRIX_BR nuls 27
+
+=== Molécules ===================================================
+1134 molécules (DCI1) différentes
+
+=== Dosages non numériques ======================================
+761 dosages non numériques, exemples : ['600 / 5', '0.625 / 2', '240 / 3.2', '0.25 / 1', '1 / 0.5', '1.5 / 250', '500 / 2.5', '500 / 400']
+
+=== Doublons (même nom, molécule, dosage, forme, présentation, prix) 
+703 lignes en double hors code-barres

@@ -1,0 +1,4 @@
+deploiement mensuel-R-2023-000164 [('15 3 1 * *', 'Africa/Casablanca')]
+prochaine execution : 2026-12-01 03:15:00+00:00 venomous-hedgehog
+prochaine execution : 2027-01-01 03:15:00+00:00 fluffy-avocet
+prochaine execution : 2027-02-01 03:15:00+00:00 orchid-lizard

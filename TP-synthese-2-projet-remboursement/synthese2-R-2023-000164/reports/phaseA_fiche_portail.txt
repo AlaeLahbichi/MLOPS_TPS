@@ -1,0 +1,14 @@
+$ ls -l data/brut/
+total 1040
+-rw-r--r--  1 alaethelegend  staff  530243 Nov  4 17:42 ref-des-medicaments-cnops-2014.xlsx
+$ md5 data/brut/ref-des-medicaments-cnops-2014.xlsx
+MD5 (data/brut/ref-des-medicaments-cnops-2014.xlsx) = 68a57c72d5eeb4c5256fba3322393d32
+--- fiche du portail (API CKAN data.gov.ma) ---
+jeu de donnees   : Réferentiel des médicaments
+producteur       : CNOPS
+licence          : Open Data Commons Open Database License (ODbL)
+ressource        : ref-des-medicaments-cnops-2014.xlsx
+taille declaree  : 530243 octets
+creation ressource: 2017-12-18T20:26:49.003242
+derniere modif ressource: 2017-12-18T20:26:48.974232
+derniere modif fiche    : 2021-12-13T16:26:23.570455

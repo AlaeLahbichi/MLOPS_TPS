@@ -1,0 +1,18 @@
+/Users/alaethelegend/Desktop/TP/.venv/lib/python3.12/site-packages/mlflow/types/utils.py:440: UserWarning: Hint: Inferred schema contains integer column(s). Integer columns in Python cannot represent missing values. If your input data contains missing values at inference time, it will be encoded as floats and will cause a schema enforcement error. The best way to avoid this problem is to infer the model schema based on a realistic data sample (training dataset) that includes missing values. Alternatively, you can declare integer columns as doubles (float64) whenever these columns may have missing values. See `Handling Integers With Missing Values <https://www.mlflow.org/docs/latest/models.html#handling-integers-with-missing-values>`_ for more details.
+  warnings.warn(
+Successfully registered model 'medicament-generique'.
+2026/10/19 15:56:45 INFO mlflow.store.model_registry.abstract_store: Waiting up to 300 seconds for model version to finish creation. Model name: medicament-generique, version 1
+Created version '1' of model 'medicament-generique'.
+[preparer] 4437 lignes d'entraînement, 1480 lignes de test, 11 variables
+🏃 View run preparer at: http://127.0.0.1:5000/#/experiments/2/runs/656900ede1b0458ba32c9b9e657cf705
+🧪 View experiment at: http://127.0.0.1:5000/#/experiments/2
+[entrainer] gradient_boosting (gradient_boosting) entraîné en 2.36 s -> models/modele.skops
+🏃 View run entrainer at: http://127.0.0.1:5000/#/experiments/2/runs/623ef2e7189b486babb746ce03f8610a
+🧪 View experiment at: http://127.0.0.1:5000/#/experiments/2
+[evaluer] F1 = 0.7973 | précision = 0.7690 | rappel = 0.8277
+🏃 View run evaluer at: http://127.0.0.1:5000/#/experiments/2/runs/542ba0403fb849b3a040f07fbcde4fd2
+🧪 View experiment at: http://127.0.0.1:5000/#/experiments/2
+[validation] ACCEPTÉ : F1 = 0.7973 >= 0.75 — medicament-generique version 1 (run 079f10c03ba04ab4ac973d4393a366fa)
+🏃 View run pipeline-gradient_boosting at: http://127.0.0.1:5000/#/experiments/2/runs/079f10c03ba04ab4ac973d4393a366fa
+🧪 View experiment at: http://127.0.0.1:5000/#/experiments/2
+code de sortie : 0

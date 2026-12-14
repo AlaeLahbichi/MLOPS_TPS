@@ -1,0 +1,14 @@
+$ (params.yaml : max_depth 12 -> 8) dvc repro
+'data/brut/ref-des-medicaments-cnops-2014.xlsx.dvc' didn't change, skipping
+Stage 'preparer' didn't change, skipping
+Running stage 'entrainer':
+> python src/entrainer.py
+foret entrainee : 200 arbres, profondeur 8, graine 164
+Updating lock file 'dvc.lock'
+
+Running stage 'evaluer':
+> python src/evaluer.py
+{'f1': 0.6667, 'precision': 0.7642, 'rappel': 0.5912}
+F1 0.6667 >= seuil 0.65 : modele accepte
+Updating lock file 'dvc.lock'
+Use `dvc push` to send your updates to remote storage.

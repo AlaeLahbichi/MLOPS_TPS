@@ -1,0 +1,22 @@
+test : 1427 lignes
+  Foret aleatoire        AUC 0.8881  F1 (classe 1) 0.7296
+  Regression logistique  AUC 0.8042  F1 (classe 1) 0.5744
+  Naive Bayes            AUC 0.7284  F1 (classe 1) 0.5108
+meilleur apprenant (AUC) : Foret aleatoire
+  matrice : VN 882  FP 90  FN 142  VP 313
+image D5_orange_fichier.png
+image D5_orange_formule_cible.png
+image D5_orange_roles_colonnes.png
+image D5_orange_echantillon.png
+image D5_orange_test_and_score.png
+image D6_orange_matrice_confusion.png
+F11 explication Orange : Model prediction: 1 (classe 1)  Base value: 0.35
+    PRIX_BR                      +0.3508
+    PH                           +0.2323
+    PPV                          -0.0829
+    PRINCEPS_GENERIQUE=G         +0.0739
+    PRINCEPS_GENERIQUE=P         +0.0677
+    UNITE_DOSAGE1=MG             -0.0059
+image F11_orange_explain_prediction.png
+image D5_orange_workflow.png
+workflow enregistre : orange/workflow_remboursement.ows

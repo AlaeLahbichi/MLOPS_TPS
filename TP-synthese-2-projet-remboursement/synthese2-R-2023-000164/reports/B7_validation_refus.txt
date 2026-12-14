@@ -1,0 +1,4 @@
+$ python src/valider.py copie_sans_PPV.xlsx
+DONNEES REFUSEES : copie_sans_PPV.xlsx
+  - colonnes manquantes : ['PPV']
+code retour : 1

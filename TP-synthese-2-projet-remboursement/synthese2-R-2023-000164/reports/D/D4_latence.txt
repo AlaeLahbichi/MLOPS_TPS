@@ -1,0 +1,12 @@
+$ python src/appeler_service.py requetes 8100
+medicament personnel : STRATTERA 18 MG (CODE 6118001071074)
+1) requete valide -> POST http://[::1]:8100/invocations
+   {'ppv': 1066.3, 'ph': 705.4, 'prix_br': 1066.3, 'ecart_br': 0.0, 'dosage': 18.0, 'generique': 0, 'nb_meme_dci': 10, 'injectable': 0, 'comprime': 0}
+   code HTTP 200 : {"predictions": [1]}
+2) requete sans la variable 'dosage'
+   {'ppv': 1066.3, 'ph': 705.4, 'prix_br': 1066.3, 'ecart_br': 0.0, 'generique': 0, 'nb_meme_dci': 10, 'injectable': 0, 'comprime': 0}
+   code HTTP 400 : {"error_code": "INVALID_PARAMETER_VALUE", "message": "Failed to predict data '      ppv     ph  prix_br  ...  nb_meme_dci  injectable  comprime\n0  1066.3  705.4   1066.3  ...           10           0         0\n\n[1 rows x 8 colum
+
+$ python src/appeler_service.py latence
+remboursement-rf       port 8000 : 50 requetes, mediane 15.58 ms, min 12.99 ms, max 16.84 ms, reponse {"predictions": [1]}
+remboursement-automl   port 8100 : 50 requetes, mediane 1.85 ms, min 1.63 ms, max 2.82 ms, reponse {"predictions": [1]}

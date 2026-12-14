@@ -1,0 +1,15 @@
+$ git status --short (apres dvc add)
+A  .dvc/.gitignore
+AM .dvc/config
+A  .dvcignore
+A  data/brut/ref-des-medicaments-cnops-2014.xlsx.dvc
+ M requirements.txt
+?? reports/B1_dvc_add.txt
+$ cat data/brut/ref-des-medicaments-cnops-2014.xlsx.dvc
+outs:
+- md5: 68a57c72d5eeb4c5256fba3322393d32
+  size: 530243
+  hash: md5
+  path: ref-des-medicaments-cnops-2014.xlsx
+$ md5 data/brut/ref-des-medicaments-cnops-2014.xlsx
+MD5 (data/brut/ref-des-medicaments-cnops-2014.xlsx) = 68a57c72d5eeb4c5256fba3322393d32

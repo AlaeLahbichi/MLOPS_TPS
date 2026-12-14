@@ -1,0 +1,13 @@
+$ MLmodel du run foret-p12-v2 (modele de reference, signature)
+entrees : 9
+  ppv          DataType.double
+  ph           DataType.double
+  prix_br      DataType.double
+  ecart_br     DataType.double
+  dosage       DataType.double
+  generique    DataType.long
+  nb_meme_dci  DataType.long
+  injectable   DataType.long
+  comprime     DataType.long
+sortie  : [Tensor('int64', (-1,))]
+exemple d'entree : {'artifact_path': 'input_example.json', 'pandas_orient': 'split', 'serving_input_path': 'serving_input_example.json', 'type': 'dataframe'}

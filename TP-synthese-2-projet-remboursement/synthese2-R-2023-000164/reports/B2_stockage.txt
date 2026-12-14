@@ -1,0 +1,6 @@
+$ dvc remote list
+stockage        
+/Users/alaethelegend/Desktop/TP/TP-synthese-2-projet-remboursement/stockage-dvc 
+(default)
+$ find ../stockage-dvc -type f
+../stockage-dvc/files/md5/68/a57c72d5eeb4c5256fba3322393d32

@@ -1,0 +1,7 @@
+production = remboursement-rf version 1, execution reference-registre-v1 (d5299e115e524a9e822f31869f25704a)
+   MODEL_CARD.md
+   explications
+   explications/graphiques/F1_importances.png
+   explications/graphiques/F2_ice_centrees.png
+   explications/graphiques/F2_pdp_ice.png
+   explications/graphiques/F4_shap_waterfall.png

@@ -1,0 +1,13 @@
+budget 10 s | modele lgbm | F1 0.8551
+config : {'n_estimators': 44, 'num_leaves': 7, 'min_child_samples': 7, 'learning_rate': np.float64(0.1301258809080873), 'log_max_bin': 9, 'colsample_bytree': np.float64(0.7120958974273369), 'reg_alpha': np.float64(0.0009765625000000002), 'reg_lambda': np.float64(0.2242861170518304)}
+budget 60 s | modele xgboost | F1 0.8417
+config : {'n_estimators': 9, 'max_leaves': 7, 'min_child_weight': np.float64(1.0883585048053477), 'learning_rate': 1.0, 'subsample': 1.0, 'colsample_bylevel': 1.0, 'colsample_bytree': np.float64(0.7426696143039091), 'reg_alpha': np.float64(0.04185697590851529), 'reg_lambda': np.float64(3.365267557245922)}
+budget 120 s | modele xgb_limitdepth | F1 0.8364
+config : {'n_estimators': 11, 'max_depth': 7, 'min_child_weight': np.float64(3.290427536277854), 'learning_rate': np.float64(0.5760000524277439), 'subsample': np.float64(0.8382602375428233), 'colsample_bylevel': np.float64(0.8913568231644633), 'colsample_bytree': np.float64(0.8485666834239763), 'reg_alpha': np.float64(0.003566234464321492), 'reg_lambda': np.float64(0.46554941559826235)}
+
+
+
+Budget	Modèle retenu	F1 test
+10 s	lgbm	        0.8551
+60 s	xgboost	        0.8417
+120 s	xgb_limitdepth	0.8364
