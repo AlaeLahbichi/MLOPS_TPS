@@ -21,3 +21,6 @@ Ce dépôt rassemble les TPs et projets MLOps. Chaque dossier de TP possède son
 - [TP 11 Applications](tp11-projet/README.md)
 - [Synthèse MLOps Médicaments](Tp_Synthese_MLOPS/README.md)
 - [Synthèse Remboursement](TP-synthese-2-projet-remboursement/README.md)
+
+
+Réalisé par : Alae Lahbichi 5IASDR4 
