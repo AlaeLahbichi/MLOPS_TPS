@@ -1,0 +1,19 @@
+Defi 4 - reproductibilite croisee (simulee : copie "fraiche" du depot dans un dossier vierge,
+meme .venv partage, puis : mlflow run . --env-manager local --experiment-name tp2-pipeline)
+
+Poste d'origine : evaluation : {'f1': 0.8636, 'precision': 0.8769, 'recall': 0.8507}
+Copie fraiche   : evaluation : {'f1': 0.8636, 'precision': 0.8769, 'recall': 0.8507}
+=> metriques identiques au chiffre pres.
+
+Ce qui a empeche la reproduction du premier coup (et la correction apportee) :
+1. Dossiers vides non versionnes : Git ne suit pas models/ ni reports/ vides ; dans un clone,
+   entrainer.py plantait (FileNotFoundError: models/model.pkl). -> os.makedirs dans entrainer.py et evaluer.py.
+2. subprocess.run(['python', ...]) : sur macOS/Linux, 'python' peut ne pas exister ou pointer vers un
+   autre interpreteur que le .venv. -> sys.executable dans pipeline.py et pipeline_defi.py.
+3. Versions des bibliotheques : sans versions figees, un autre poste installe un autre scikit-learn
+   (ex. rf-600-24 : 0.8636 ici contre 0.8631 dans le sujet). -> requirements-tp01-05.txt a versions epinglees.
+4. Commandes du sujet propres a Linux : 'sed -i' exige sed -i '' sous macOS ; sous zsh, la boucle
+   for p in '100 4' ... ne decoupe pas $p (il faut bash). -> scripts lances avec bash.
+5. Donnees : le CSV doit etre fourni (ou regenere par donnees.py du TP 1, graine fixe) ; sans DVC,
+   rien ne garantit qu'il s'agit du meme fichier. -> md5 verifie : 6203c87193e8cda3ca48b453c49dbca0.
+6. Adresse du serveur MLflow ecrite en dur (IP_DU_PROF) -> variable d'environnement MLFLOW_DEFI_URI.

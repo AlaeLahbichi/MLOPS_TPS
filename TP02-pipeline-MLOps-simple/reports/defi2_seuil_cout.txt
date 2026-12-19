@@ -1,0 +1,3 @@
+seuil 0.50 : (20800, 20, 16)
+meilleur seuil : 0.06 -> cout 7650 MAD | 2 fraudes manquees | 113 fausses alertes
+economie : 13150 MAD (63%) par rapport au seuil 0.50

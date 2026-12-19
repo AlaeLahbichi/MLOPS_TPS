@@ -1,0 +1,6 @@
+$ dvc status
+data/transactions.csv.dvc:
+	changed outs:
+		modified:           data/transactions.csv
+$ dvc push
+1 file pushed

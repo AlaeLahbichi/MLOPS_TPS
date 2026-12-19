@@ -46,3 +46,6 @@ __pycache__/
 mlruns/
 mlartifacts/
 graphify-out/
+
+# TP 5 : journal FLAML demande en livrable
+!TP05-explorer-AutoML-et-low-code/reports/flaml.log

@@ -1,0 +1,6 @@
+budget 10 s | modele lgbm | F1 0.8736
+config : {'n_estimators': 64, 'num_leaves': 4, 'min_child_samples': 4, 'learning_rate': np.float64(0.5633177460591924), 'log_max_bin': 9, 'colsample_bytree': np.float64(0.8279183999062399), 'reg_alpha': np.float64(0.008096163088497888), 'reg_lambda': np.float64(0.16653544744588902)}
+budget 60 s | modele lgbm | F1 0.8636
+config : {'n_estimators': 155, 'num_leaves': 4, 'min_child_samples': 4, 'learning_rate': np.float64(0.606270151008681), 'log_max_bin': 9, 'colsample_bytree': np.float64(0.7938312393717447), 'reg_alpha': np.float64(0.0047954004271639076), 'reg_lambda': np.float64(1.4705357729938282)}
+budget 120 s | modele lgbm | F1 0.8636
+config : {'n_estimators': 155, 'num_leaves': 4, 'min_child_samples': 4, 'learning_rate': np.float64(0.606270151008681), 'log_max_bin': 9, 'colsample_bytree': np.float64(0.7938312393717447), 'reg_alpha': np.float64(0.0047954004271639076), 'reg_lambda': np.float64(1.4705357729938282)}

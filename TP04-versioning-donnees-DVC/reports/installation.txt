@@ -1,0 +1,4 @@
+$ dvc init
+$ dvc remote add -d local ../stockage-dvc
+Setting 'local' as a default remote.
+commit : chore: initialisation DVC

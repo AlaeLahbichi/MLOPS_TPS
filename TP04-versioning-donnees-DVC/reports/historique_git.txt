@@ -1,0 +1,6 @@
+1822df3 (HEAD -> main, tag: v3) pipeline DVC complet
+0c975a3 pipeline DVC (max_depth 6)
+77ed25d (tag: v2) data: jeu de donnees v2
+1735179 (tag: v1) data: jeu de donnees v1
+a64152b chore: initialisation DVC
+bb4f5da code du pipeline (TP 2)

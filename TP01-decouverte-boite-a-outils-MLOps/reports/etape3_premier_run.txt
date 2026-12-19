@@ -1,0 +1,4 @@
+2026/12/19 00:38:35 INFO mlflow.tracking.fluent: Experiment with name 'tp1-decouverte' does not exist. Creating a new experiment.
+F1 = 0.8549
+🏃 View run rf-200-8 at: http://127.0.0.1:5000/#/experiments/1/runs/97471665331e42039d8c2eb8ea6b033e
+🧪 View experiment at: http://127.0.0.1:5000/#/experiments/1

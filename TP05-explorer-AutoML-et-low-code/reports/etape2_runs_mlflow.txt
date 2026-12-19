@@ -1,0 +1,4 @@
+  tags.mlflow.runName params.modele_retenu  metrics.f1  metrics.duree_s
+0           flaml-10s                 lgbm    0.873563             10.2
+1           flaml-60s                 lgbm    0.863636             60.1
+2          flaml-120s                 lgbm    0.863636            120.1

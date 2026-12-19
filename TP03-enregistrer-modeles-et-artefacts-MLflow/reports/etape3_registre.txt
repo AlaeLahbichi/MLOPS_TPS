@@ -1,0 +1,3 @@
+version 1 - F1 0.8669
+version 2 - F1 0.8636
+version 3 - F1 0.8549

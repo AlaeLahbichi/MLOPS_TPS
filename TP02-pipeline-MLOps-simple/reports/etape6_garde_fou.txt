@@ -1,0 +1,5 @@
+preparation : 3750 lignes train / 1250 lignes test
+entrainement : modele ecrit dans models/model.pkl
+evaluation : {'f1': 0.2013, 'precision': 1.0, 'recall': 0.1119}
+modele refuse : F1 0.2013 < seuil 0.82
+code de sortie : 1

@@ -1,0 +1,11 @@
+$ dvc add data/transactions.csv
+$ cat data/transactions.csv.dvc
+outs:
+- md5: 6203c87193e8cda3ca48b453c49dbca0
+  size: 80901
+  hash: md5
+  path: transactions.csv
+$ ls -l data/transactions.csv.dvc
+97 octets
+$ dvc push
+1 file pushed

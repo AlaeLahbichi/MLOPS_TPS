@@ -1,0 +1,37 @@
+$ dvc exp run -S entrainement.max_depth=8
+evaluation : {'f1': 0.8594, 'precision': 0.9016, 'recall': 0.8209}
+Ran experiment(s): gawsy-dolt
+$ dvc exp run -S entrainement.max_depth=16
+evaluation : {'f1': 0.8626, 'precision': 0.8828, 'recall': 0.8433}
+Ran experiment(s): tumid-conk
+$ dvc exp run -S entrainement.n_estimators=600 -S entrainement.max_depth=20
+evaluation : {'f1': 0.8636, 'precision': 0.8769, 'recall': 0.8507}
+Ran experiment(s): dirty-chow
+
+$ dvc exp show --only-changed --drop Created --no-pager
+ ──────────────────────────────────────────────────────────── 
+  Experiment                     f1   precision   recall   …  
+ ──────────────────────────────────────────────────────────── 
+  workspace                  0.8636      0.8769   0.8507   …  
+  main                       0.8306      0.9035   0.7687   …  
+  ├── 2c0f646 [dirty-chow]   0.8636      0.8769   0.8507   …  
+  ├── 7459cd0 [tumid-conk]   0.8626      0.8828   0.8433   …  
+  └── 1291319 [gawsy-dolt]   0.8594      0.9016   0.8209   …  
+ ──────────────────────────────────────────────────────────── 
+
+$ dvc metrics diff HEAD
+Path                  Metric     HEAD    workspace    Change
+reports/metrics.json  f1         0.8306  0.8636       0.033
+reports/metrics.json  precision  0.9035  0.8769       -0.0266
+reports/metrics.json  recall     0.7687  0.8507       0.082
+commits apres exp : 5
+
+$ dvc exp show --only-changed --drop Created --md
+| Experiment               | f1     | precision   | recall   | entrainement.n_estimators   | entrainement.max_depth   | models/model.pkl                 |
+|--------------------------|--------|-------------|----------|-----------------------------|--------------------------|----------------------------------|
+| workspace                | 0.8636 | 0.8769      | 0.8507   | 600                         | 20                       | 1336fc24b2983b94e33da25587a4d8b7 |
+| main                     | 0.8306 | 0.9035      | 0.7687   | 300                         | 6                        | 73e0d7ca8cd3f63cb2222a857ad14d8d |
+| ├── 2c0f646 [dirty-chow] | 0.8636 | 0.8769      | 0.8507   | 600                         | 20                       | 1336fc24b2983b94e33da25587a4d8b7 |
+| ├── 7459cd0 [tumid-conk] | 0.8626 | 0.8828      | 0.8433   | 300                         | 16                       | 6e684e10916a9384b9e7cf44741fd3d9 |
+| └── 1291319 [gawsy-dolt] | 0.8594 | 0.9016      | 0.8209   | 300                         | 8                        | 65f0afad1f86fd399f03db93ccf21271 |
+

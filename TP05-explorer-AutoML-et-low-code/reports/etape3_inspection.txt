@@ -1,0 +1,4 @@
+modeles essayes : ['lgbm', 'rf', 'xgboost', 'extra_tree', 'xgb_limitdepth', 'sgd', 'lrl1']
+meilleure config : {'n_estimators': 155, 'num_leaves': 4, 'min_child_samples': 4, 'learning_rate': np.float64(0.606270151008681), 'log_max_bin': 9, 'colsample_bytree': np.float64(0.7938312393717447), 'reg_alpha': np.float64(0.0047954004271639076), 'reg_lambda': np.float64(1.4705357729938282)}
+temps du meilleur essai : 0.1 s
+      10 lignes dans reports/flaml.log

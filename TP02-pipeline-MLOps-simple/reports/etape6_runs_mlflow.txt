@@ -1,0 +1,9 @@
+  tags.mlflow.runName           tags.mlflow.parentRunId metrics.f1 tags.statut
+0            pipeline                                       0.8636            
+1            preparer  38cd834b586d43a09d9d9aa0dd7c9259                       
+2           entrainer  38cd834b586d43a09d9d9aa0dd7c9259                       
+3             evaluer  38cd834b586d43a09d9d9aa0dd7c9259                       
+4            pipeline                                       0.2013      refuse
+5            preparer  970108a57440417296b046223ca53f47                       
+6           entrainer  970108a57440417296b046223ca53f47                       
+7             evaluer  970108a57440417296b046223ca53f47                       

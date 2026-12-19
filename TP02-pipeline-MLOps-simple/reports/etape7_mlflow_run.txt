@@ -1,0 +1,6 @@
+preparation : 3750 lignes train / 1250 lignes test
+evaluation : {'f1': 0.8636, 'precision': 0.8769, 'recall': 0.8507}
+Registered model 'fraude-tp2' already exists. Creating a new version of this model...
+Created version '2' of model 'fraude-tp2'.
+modele accepte (F1 0.8636 >= 0.82) et enregistre
+2026/12/19 00:42:47 INFO mlflow.projects: === Run (ID '783383b858f0429a90e9fb32be33968d') succeeded ===

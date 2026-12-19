@@ -1,0 +1,8 @@
+$ git checkout v1 && dvc checkout
+M       data/transactions.csv
+montant,anciennete,freq_24h,nuit,fraude
+493.42,4,3,0,0
+$ git checkout main && dvc checkout
+M       data/transactions.csv
+montant,anciennete,freq_24h,nuit,fraude
+641.45,4,3,0,0

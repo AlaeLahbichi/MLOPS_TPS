@@ -1,0 +1,6 @@
+validation OK : 5000 lignes, taux de fraude 11.4%
+VALIDATION ECHOUEE
+ - valeurs manquantes : 25
+ - montants <= 0 : 40 lignes
+ - nuit doit valoir 0 ou 1
+code de sortie : 1

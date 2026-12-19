@@ -1,0 +1,8 @@
+# modele de base (rf 300/12)
+binome-alae : F1 0.8636 | 8.15 Mo | 17.8 ms | contraintes NON respectees
+# rf 60/14 (exemple du sujet)
+binome-alae : F1 0.8615 | 1.65 Mo | 5.0 ms | contraintes OK
+# rf 40/16
+binome-alae : F1 0.8692 | 1.11 Mo | 3.0 ms | contraintes OK
+# logreg sur log10(montant) + seuil optimise par CV (soumission)
+binome-alae : F1 0.8623 | 0.0 Mo | 0.9 ms | contraintes OK

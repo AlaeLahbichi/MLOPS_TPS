@@ -1,0 +1,3 @@
+preparation : 3750 lignes train / 1250 lignes test
+entrainement : modele ecrit dans models/model.pkl
+evaluation : {'f1': 0.8636, 'precision': 0.8769, 'recall': 0.8507}

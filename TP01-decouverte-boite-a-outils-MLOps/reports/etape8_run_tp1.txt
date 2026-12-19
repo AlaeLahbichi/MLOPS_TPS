@@ -1,0 +1,7 @@
+data/transactions.csv ecrit : 5000 lignes, 568 fraudes
+F1 = 0.6634
+F1 = 0.8549
+F1 = 0.8636
+F1 = 0.8669
+F1 = 0.8636
+TP1 termine - consultez http://127.0.0.1:5000

@@ -1,0 +1,6 @@
+Successfully registered model 'fraude-tp1'.
+2026/12/19 00:39:52 WARNING mlflow.tracking._model_registry.fluent: Run with id b246a6b4728f41d0aac35ae790da1ceb has no artifacts at artifact path 'model', registering model based on models:/m-24f482968c034f1797b917a4fc5a283c instead
+2026/12/19 00:39:52 INFO mlflow.store.model_registry.abstract_store: Waiting up to 300 seconds for model version to finish creation. Model name: fraude-tp1, version 1
+Created version '1' of model 'fraude-tp1'.
+meilleure execution : rf-500-16 b246a6b4728f41d0aac35ae790da1ceb 0.8669
+version 1 promue en production

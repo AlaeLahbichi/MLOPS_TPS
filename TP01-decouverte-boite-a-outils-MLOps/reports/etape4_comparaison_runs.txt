@@ -1,0 +1,7 @@
+                             run_id tags.mlflow.runName  metrics.f1_test params.n_estimators params.max_depth
+0  97471665331e42039d8c2eb8ea6b033e            rf-200-8         0.854902                 200                8
+1  34485a68fca84618b3af592340b850bf            rf-100-4         0.663415                 100                4
+2  69ab64d6cff844158e07988f8198741d            rf-200-8         0.854902                 200                8
+3  8c9978facfc54c3cadea5d47d83404e8           rf-300-12         0.863636                 300               12
+4  b246a6b4728f41d0aac35ae790da1ceb           rf-500-16         0.866920                 500               16
+5  2141037df7104323b6491690bf5992c2           rf-600-24         0.863636                 600               24
