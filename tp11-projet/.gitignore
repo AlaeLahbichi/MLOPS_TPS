@@ -21,6 +21,4 @@ graphify-out/
 .github/modernize/
 .DS_Store
 TP11-*.pdf
-.claude/
 AGENTS.md
-CLAUDE.md
